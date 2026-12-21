@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        body {
+            background: #080808;
+            color: white;
+            /* padding-top: 100px; */
+        }
+
+        .main {
+            background: radial-gradient(at bottom left, #ff5100, transparent 50%), #090909;
+            border: 4px solid #ff7040;
+            border-radius: 18px;
+            min-height: 95vh;
+            margin: 10px;
+        }
+
+        .navbar {
+            position: sticky;
+            top: 14px;
+            z-index: 1030;
+            background: #090909;
+            min-height: 85px;
+            border-radius: 12px;
+        }
+
+        .navbar-brand {
+            color: white !important;
+        }
+
+        .nav-link {
+            color: white !important;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #ff7040 !important;
+        }
+
+        .navbar-toggler {
+            border-color: #ff7040;
+        }
+
+        .dashboard {
+            background-color: #151515;
+            border-radius: 12px;
+            min-height: 400px;
+        }
+
+        /* courses section css */
+        .card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            border-radius: 12px;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 25px rgba(253, 251, 251, 0.25);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <div class="main">
+
+        <nav class="navbar navbar-expand-lg navbar-dark p-3 p-lg-4">
+
+            <div class="container-fluid">
+
+                <a class="navbar-brand fw-bold d-flex align-items-center gap-2 text-wrap" href="netleap.html">
+
+                    <img src="./assets/logo.png" alt="Netleap Logo" width="80" height="35" class="img-fluid rounded">
+
+                    <span class="fs-6 fs-lg-5">
+                        Netleap IT Training & Solutions
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+
+                    <ul class="navbar-nav mx-auto text-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="netleap.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="courses.html">Courses</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="career.html">Career</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="events.html">Events</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="internship.html">Internship</a>
+                        </li>
+
+                    </ul>
+
+                    <div class="text-center mt-3 mt-lg-0">
+                        <a href="#" class="btn btn-warning text-white fw-bold">
+                            <b style="color:#080808;">Get Started Free</b>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+
+
+        <!-- ALL COURSES SECTION -->
+        <section class="py-5 bg-black">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <span class="badge border border-warning text-warning px-3 py-2">OUR COURSES</span>
+                    <h2 class="text-white fw-bold mt-3">
+                        Explore Our <span class="text-warning">IT Courses</span>
+                    </h2>
+                    <p class="text-secondary">Build your future with industry-ready skills.</p>
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- LEFT SIDE -->
+                    <div class="col-12 col-lg-4">
+
+                        <div class="card bg-dark border-secondary text-white h-100 shadow">
+
+                            <div class="card-body p-4">
+
+                                <span class="badge bg-warning text-dark mb-3">
+                                    <i class="fa-solid fa-circle me-1"></i> LIVE LEARNING
+                                </span>
+
+                                <img src="./assets/courses.gif" class="img-fluid rounded-3 w-100 mb-4"
+                                    style="height:200px; object-fit:cover;" alt="IT Learning">
+
+                                <h3 class="fw-bold">
+                                    Learn. Practice. <span class="text-warning">Grow.</span>
+                                </h3>
+
+                                <p class="text-secondary mt-3">
+                                    Upgrade your technical skills with expert trainers,
+                                    practical sessions and real-world projects.
+                                    Start your IT career with NetLeap.
+                                </p>
+
+                                <hr class="border-secondary">
+
+                                <p><i class="fa-solid fa-laptop-code text-warning me-2"></i> Practical Training</p>
+
+                                <p><i class="fa-solid fa-user-tie text-warning me-2"></i> Expert Mentors</p>
+
+                                <p><i class="fa-solid fa-certificate text-warning me-2"></i> Certification</p>
+
+                                <a href="contact.html" class="btn btn-warning w-100 fw-bold mt-3">
+                                    Join Now <i class="fa-solid fa-arrow-right ms-2"></i>
+                                </a>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- RIGHT SIDE - 8 COURSES -->
+                    <div class="col-12 col-lg-8">
+
+                        <div class="row g-3">
+
+                            <!-- COURSE 1 -->
+                            <div class="col-6">
+                                <div class="card bg-dark border-secondary text-white h-100">
+                                    <div class="card-body">
+                                        <i class="fa-brands fa-react fs-2 text-warning mb-3"></i>
+                                        <h6 class="fw-bold">Full Stack Development</h6>
+                                        <p class="small text-secondary">React, Node.js, MongoDB</p>
+                                        <a href="#" class="text-warning text-decoration-none small">Explore More →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- COURSE 2 -->
+                            <div class="col-6">
+                                <div class="card bg-dark border-secondary text-white h-100">
+                                    <div class="card-body">
+                                        <i class="fa-brands fa-python fs-2 text-warning mb-3"></i>
+                                        <h6 class="fw-bold">Python Development</h6>
+                                        <p class="small text-secondary">Python, Django, Flask</p>
+                                        <a href="#" class="text-warning text-decoration-none small">Explore More →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- COURSE 3 -->
+                            <div class="col-6">
+                                <div class="card bg-dark border-secondary text-white h-100">
+                                    <div class="card-body">
+                                        <i class="fa-brands fa-java fs-2 text-warning mb-3"></i>
+                                        <h6 class="fw-bold">Java Development</h6>
+                                        <p class="small text-secondary">Core Java, Advanced Java</p>
+                                        <a href="#" class="text-warning text-decoration-none small">Explore More →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- COURSE 4 -->
+                            <div class="col-6">
+                                <div class="card bg-dark border-secondary text-white h-100">
+                                    <div class="card-body">
+                                        <i class="fa-solid fa-brain fs-2 text-warning mb-3"></i>
+                                        <h6 class="fw-bold">Artificial Intelligence</h6>
+                                        <p class="small text-secondary">AI, ML, Deep Learning</p>
+                                        <a href="#" class="text-warning text-decoration-none small">Explore More →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- COURSE 5 -->
+                            <div class="col-6">
+                                <div class="card bg-dark border-secondary text-white h-100">
+                                    <div class="card-body">
+                                        <i class="fa-solid fa-chart-line fs-2 text-warning mb-3"></i>
+                                        <h6 class="fw-bold">Data Science</h6>
+                                        <p class="small text-secondary">Python, SQL, Analytics</p>
+                                        <a href="#" class="text-warning text-decoration-none small">Explore More →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- COURSE 6 -->
+                            <div class="col-6">
+                                <div class="card bg-dark border-secondary text-white h-100">
+                                    <div class="card-body">
+                                        <i class="fa-solid fa-cloud fs-2 text-warning mb-3"></i>
+                                        <h6 class="fw-bold">Cloud Computing</h6>
+                                        <p class="small text-secondary">AWS, Microsoft Azure</p>
+                                        <a href="#" class="text-warning text-decoration-none small">Explore More →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- COURSE 7 -->
+                            <div class="col-6">
+                                <div class="card bg-dark border-secondary text-white h-100">
+                                    <div class="card-body">
+                                        <i class="fa-solid fa-shield-halved fs-2 text-warning mb-3"></i>
+                                        <h6 class="fw-bold">Cyber Security</h6>
+                                        <p class="small text-secondary">Network Security, Ethical Hacking</p>
+                                        <a href="#" class="text-warning text-decoration-none small">Explore More →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- COURSE 8 -->
+                            <div class="col-6">
+                                <div class="card bg-dark border-secondary text-white h-100">
+                                    <div class="card-body">
+                                        <i class="fa-solid fa-palette fs-2 text-warning mb-3"></i>
+                                        <h6 class="fw-bold">Web Designing</h6>
+                                        <p class="small text-secondary">HTML, CSS, JavaScript</p>
+                                        <a href="#" class="text-warning text-decoration-none small">Explore More →</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOTSTRAP JS -->
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
