@@ -348,9 +348,43 @@
                     </div>
                 </div>
             </section>
+            <h1> hii</h1>
 
             <!-- ACHIEVEMENTS SECTION -->
-            <section class="bg-white py-5">
+            <style>
+                .achievement-section {
+                    animation: achievementFadeUp 0.8s ease-out both;
+                }
+
+                .achievement-section .stat-hover {
+                    transition: transform 0.25s ease, box-shadow 0.25s ease;
+                }
+
+                .achievement-section .stat-hover:hover {
+                    transform: translateY(-6px);
+                    box-shadow: 0 0.75rem 1.25rem rgba(30, 59, 47, 0.12);
+                }
+
+                @keyframes achievementFadeUp {
+                    from {
+                        opacity: 0;
+                        transform: translateY(24px);
+                    }
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+
+                @media (prefers-reduced-motion: reduce) {
+                    .achievement-section,
+                    .achievement-section .stat-hover {
+                        animation: none;
+                        transition: none;
+                    }
+                }
+            </style>
+            <section class="achievement-section bg-white py-5">
                 <div class="container py-3">
                     <div class="card border border-top border-4 border-danger rounded-4 shadow-sm p-4 p-lg-5"
                         style="border-color: #dee2e6 #dee2e6 #dee2e6 #dee2e6 !important; border-top-color: #1E3B2F !important;">
