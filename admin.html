@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Netleap IT Training & Solutions</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="bg-light text-dark">
+
+    <!-- TOP ADMIN HEADER -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top py-2 px-2 px-lg-0">
+        <div class="container navbar-glass border border-top-0 border-bottom rounded-4 shadow-sm py-2 px-3 px-lg-4"
+            style="border-top: 3px solid #1E3B2F !important;">
+            <a class="navbar-brand d-flex align-items-center gap-2 text-dark" href="admin.html">
+                <img src="./assets/logo.png" alt="Netleap Logo" class="brand-logo">
+                <span class="d-flex flex-column lh-1">
+                    <span class="fw-bold fs-6 text-dark">Netleap <span class="text-danger">Admin</span></span>
+                    <small class="text-secondary fw-medium" style="font-size: 0.65rem;">Node.js + MongoDB</small>
+                </span>
+            </a>
+
+            <div class="d-flex align-items-center gap-2 ms-auto">
+                <span class="badge rounded-pill bg-success-subtle text-success border border-success-subtle d-none d-sm-inline-flex align-items-center gap-1 px-3 py-2">
+                    <i class="fa-solid fa-database"></i> MongoDB Connected
+                </span>
+                <a href="netleap.html" class="btn btn-outline-danger rounded-pill btn-sm fw-semibold px-3 text-nowrap">
+                    <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> View Website
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-4">
+
+        <!-- ALERT FEEDBACK -->
+        <div id="adminAlert" class="d-none"></div>
+
+        <div class="row g-4">
+
+            <!-- SIDEBAR -->
+            <div class="col-12 col-lg-3">
+                <div class="card border rounded-4 shadow-sm sticky-lg-top" style="top: 90px;">
+                    <div class="card-body p-2 p-lg-3">
+                        <div class="small fw-bold text-secondary text-uppercase px-2 mb-2 d-none d-lg-block">Menu</div>
+                        <div class="nav flex-nowrap flex-lg-column overflow-x-auto nav-pills gap-1 pb-1 pb-lg-0" id="adminTabs" role="tablist">
+                            <button class="nav-link active text-start text-nowrap fw-semibold rounded-3 flex-shrink-0" data-bs-toggle="pill" data-bs-target="#tab-overview" id="tab-overview-btn" type="button">
+                                <i class="fa-solid fa-gauge-high me-2"></i>Overview
+                            </button>
+                            <button class="nav-link text-start text-nowrap fw-semibold rounded-3 d-flex justify-content-between align-items-center gap-2 flex-shrink-0" data-bs-toggle="pill" data-bs-target="#tab-courses" id="tab-courses-btn" type="button">
+                                <span><i class="fa-solid fa-book-open me-2"></i>Courses</span>
+                                <span class="badge rounded-pill bg-light text-dark border" id="navCoursesCount">0</span>
+                            </button>
+                            <button class="nav-link text-start text-nowrap fw-semibold rounded-3 d-flex justify-content-between align-items-center gap-2 flex-shrink-0" data-bs-toggle="pill" data-bs-target="#tab-events" id="tab-events-btn" type="button">
+                                <span><i class="fa-solid fa-calendar-days me-2"></i>Events</span>
+                                <span class="badge rounded-pill bg-light text-dark border" id="navEventsCount">0</span>
+                            </button>
+                            <button class="nav-link text-start text-nowrap fw-semibold rounded-3 d-flex justify-content-between align-items-center gap-2 flex-shrink-0" data-bs-toggle="pill" data-bs-target="#tab-gallery" id="tab-gallery-btn" type="button">
+                                <span><i class="fa-solid fa-images me-2"></i>Gallery</span>
+                                <span class="badge rounded-pill bg-light text-dark border" id="navGalleryCount">0</span>
+                            </button>
+                            <button class="nav-link text-start text-nowrap fw-semibold rounded-3 d-flex justify-content-between align-items-center gap-2 flex-shrink-0" data-bs-toggle="pill" data-bs-target="#tab-apps" id="tab-apps-btn" type="button">
+                                <span><i class="fa-solid fa-inbox me-2"></i>Applications</span>
+                                <span class="badge rounded-pill bg-danger text-white" id="navAppsCount">0</span>
+                            </button>
+                        </div>
+
+                        <div class="d-none d-lg-block">
+                        <hr class="my-3">
+                        <div class="small fw-bold text-secondary text-uppercase px-2 mb-2">Live Pages</div>
+                        <div class="d-flex flex-column gap-1 small px-2">
+                            <a href="Courses.html" class="text-secondary text-decoration-none py-1"><i class="fa-solid fa-link text-danger me-2"></i>Courses Page</a>
+                            <a href="events.html" class="text-secondary text-decoration-none py-1"><i class="fa-solid fa-link text-danger me-2"></i>Events Page</a>
+                            <a href="gallery.html" class="text-secondary text-decoration-none py-1"><i class="fa-solid fa-link text-danger me-2"></i>Gallery Page</a>
+                            <a href="internship.html" class="text-secondary text-decoration-none py-1"><i class="fa-solid fa-link text-danger me-2"></i>Internship Page</a>
+                            <a href="contact.html" class="text-secondary text-decoration-none py-1"><i class="fa-solid fa-link text-danger me-2"></i>Contact Page</a>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAIN TABS -->
+            <div class="col-12 col-lg-9">
+                <div class="tab-content">
+
+                    <!-- OVERVIEW -->
+                    <div class="tab-pane fade show active" id="tab-overview">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                            <div>
+                                <h3 class="fw-bold mb-1">Welcome Back, <span class="text-danger">Admin</span></h3>
+                                <p class="text-secondary mb-0">All data is stored directly in MongoDB through Node.js &amp; Express.</p>
+                            </div>
+                            <button type="button" class="btn btn-outline-danger rounded-pill btn-sm fw-semibold px-3" id="loadDemoBtn">
+                                <i class="fa-solid fa-rotate me-1"></i> Reset Demo Data
+                            </button>
+                        </div>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-6 col-md-3">
+                                <div class="card border rounded-4 shadow-sm p-3 h-100">
+                                    <i class="fa-solid fa-book-open text-danger fs-4 mb-2"></i>
+                                    <div class="fs-3 fw-bold" id="kpiCourses">8</div>
+                                    <small class="text-secondary">Total Courses</small>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="card border rounded-4 shadow-sm p-3 h-100">
+                                    <i class="fa-solid fa-calendar-days text-danger fs-4 mb-2"></i>
+                                    <div class="fs-3 fw-bold" id="kpiEvents">3</div>
+                                    <small class="text-secondary">Total Events</small>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="card border rounded-4 shadow-sm p-3 h-100">
+                                    <i class="fa-solid fa-images text-danger fs-4 mb-2"></i>
+                                    <div class="fs-3 fw-bold" id="kpiGallery">0</div>
+                                    <small class="text-secondary">Added Photos</small>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="card border rounded-4 shadow-sm p-3 h-100">
+                                    <i class="fa-solid fa-inbox text-success fs-4 mb-2"></i>
+                                    <div class="fs-3 fw-bold" id="kpiApps">0</div>
+                                    <small class="text-secondary">Apps (<span id="kpiNewApps">0</span> new)</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-6 col-md-3"><button class="card border rounded-4 shadow-sm card-hover w-100 p-3 bg-white fw-bold small text-dark" onclick="openTab('tab-courses-btn')"><i class="fa-solid fa-plus text-danger me-1"></i>Add Course</button></div>
+                            <div class="col-6 col-md-3"><button class="card border rounded-4 shadow-sm card-hover w-100 p-3 bg-white fw-bold small text-dark" onclick="openTab('tab-events-btn')"><i class="fa-solid fa-calendar-plus text-danger me-1"></i>Add Event</button></div>
+                            <div class="col-6 col-md-3"><button class="card border rounded-4 shadow-sm card-hover w-100 p-3 bg-white fw-bold small text-dark" onclick="openTab('tab-gallery-btn')"><i class="fa-solid fa-cloud-arrow-up text-danger me-1"></i>Add Photo</button></div>
+                            <div class="col-6 col-md-3"><button class="card border rounded-4 shadow-sm card-hover w-100 p-3 bg-white fw-bold small text-dark" onclick="openTab('tab-apps-btn')"><i class="fa-solid fa-inbox text-danger me-1"></i>Applications</button></div>
+                        </div>
+
+                        <div class="card border rounded-4 shadow-sm">
+                            <div class="card-header bg-white border-bottom py-3 d-flex justify-content-between align-items-center">
+                                <h6 class="fw-bold mb-0">Recent Applications &amp; Inquiries</h6>
+                                <button class="btn btn-sm btn-outline-danger rounded-pill fw-semibold" onclick="openTab('tab-apps-btn')">View All</button>
+                            </div>
+                            <div class="table-responsive">
+                                <table class="table table-hover align-middle mb-0 small">
+                                    <thead class="table-light">
+                                        <tr><th class="ps-3">Name</th><th>Type</th><th>Domain / Course</th><th>Phone</th><th>Status</th></tr>
+                                    </thead>
+                                    <tbody id="recentAppsBody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COURSES TAB -->
+                    <div class="tab-pane fade" id="tab-courses">
+                        <h3 class="fw-bold mb-3">Manage <span class="text-danger">Courses</span></h3>
+                        <div class="card border rounded-4 shadow-sm mb-4">
+                            <div class="card-body p-4">
+                                <form id="addCourseForm">
+                                    <div class="row g-3">
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Course Title *</label><input type="text" class="form-control" id="courseTitle" required></div>
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Tech Stack *</label><input type="text" class="form-control" id="courseStack" required></div>
+                                        <div class="col-md-4"><label class="form-label small fw-semibold">Duration *</label><input type="text" class="form-control" id="courseDuration" placeholder="3 - 4 Months" required></div>
+                                        <div class="col-md-4"><label class="form-label small fw-semibold">Level</label><select class="form-select" id="courseLevel"><option>Beginner Friendly</option><option>Beginner to Intermediate</option><option selected>Beginner to Advanced</option><option>Intermediate</option></select></div>
+                                        <div class="col-md-4"><label class="form-label small fw-semibold">Icon</label><select class="form-select" id="courseIcon"><option value="fa-solid fa-code">Code</option><option value="fa-brands fa-react">React</option><option value="fa-brands fa-python">Python</option><option value="fa-brands fa-java">Java</option><option value="fa-solid fa-brain">AI</option><option value="fa-solid fa-chart-line">Analytics</option><option value="fa-solid fa-cloud">Cloud</option><option value="fa-solid fa-shield-halved">Security</option><option value="fa-solid fa-gears">DevOps</option></select></div>
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Mode</label><input type="text" class="form-control" id="courseMode" value="Offline / Online Live"></div>
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Description *</label><input type="text" class="form-control" id="courseDesc" required></div>
+                                        <div class="col-12"><label class="form-label small fw-semibold">Syllabus Topics (one per line)</label><textarea class="form-control" id="courseTopics" rows="2"></textarea></div>
+                                        <div class="col-12 text-end"><button type="submit" class="btn btn-danger rounded-pill fw-semibold px-4">Add Course</button></div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="row g-3" id="adminCoursesList"></div>
+                    </div>
+
+                    <!-- EVENTS TAB -->
+                    <div class="tab-pane fade" id="tab-events">
+                        <h3 class="fw-bold mb-3">Manage <span class="text-danger">Events</span></h3>
+                        <div class="card border rounded-4 shadow-sm mb-4">
+                            <div class="card-body p-4">
+                                <form id="addEventForm">
+                                    <div class="row g-3">
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Event Title *</label><input type="text" class="form-control" name="title" required></div>
+                                        <div class="col-md-3"><label class="form-label small fw-semibold">Category *</label><select class="form-select" name="category"><option value="bootcamp">Bootcamp</option><option value="workshop">Workshop</option><option value="seminar">Seminar</option><option value="competition">Competition</option></select></div>
+                                        <div class="col-md-3"><label class="form-label small fw-semibold">Date</label><input type="date" class="form-control" name="date"></div>
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Location</label><input type="text" class="form-control" name="location"></div>
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Description *</label><input type="text" class="form-control" name="desc" required></div>
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Upload Banner (saved in /uploads)</label><input type="file" class="form-control" name="imageFile" accept="image/*"></div>
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">OR Paste Image URL</label><input type="url" class="form-control" name="imageUrl" placeholder="https://..."></div>
+                                        <div class="col-12 text-end"><button type="submit" class="btn btn-danger rounded-pill fw-semibold px-4">Add Event</button></div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="row g-3" id="adminEventsList"></div>
+                    </div>
+
+                    <!-- GALLERY TAB -->
+                    <div class="tab-pane fade" id="tab-gallery">
+                        <h3 class="fw-bold mb-3">Manage <span class="text-danger">Gallery</span></h3>
+                        <div class="card border rounded-4 shadow-sm mb-4">
+                            <div class="card-body p-4">
+                                <form id="addPhotoForm">
+                                    <div class="row g-3">
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Photo Title *</label><input type="text" class="form-control" name="title" required></div>
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Category</label><select class="form-select" name="category"><option>Training</option><option>Workshops</option><option>Events</option><option>Achievements</option><option>Student Life</option></select></div>
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">Upload Photo (saved in /uploads)</label><input type="file" class="form-control" name="imageFile" accept="image/*"></div>
+                                        <div class="col-md-6"><label class="form-label small fw-semibold">OR Paste Image URL</label><input type="url" class="form-control" name="imageUrl" placeholder="https://..."></div>
+                                        <div class="col-12 text-end"><button type="submit" class="btn btn-danger rounded-pill fw-semibold px-4">Add Photo</button></div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="row g-3" id="adminGalleryList"></div>
+                    </div>
+
+                    <!-- APPLICATIONS TAB -->
+                    <div class="tab-pane fade" id="tab-apps">
+                        <h3 class="fw-bold mb-3">Applications &amp; <span class="text-danger">Inquiries</span></h3>
+                        <div class="card border rounded-4 shadow-sm">
+                            <div class="card-header bg-white border-bottom py-3">
+                                <div class="row g-2 align-items-center">
+                                    <div class="col-md-7 d-flex gap-2 flex-wrap">
+                                        <button type="button" class="btn btn-sm btn-danger rounded-pill fw-semibold app-filter" data-filter="All">All</button>
+                                        <button type="button" class="btn btn-sm btn-outline-danger rounded-pill fw-semibold app-filter" data-filter="Internship">Internship</button>
+                                        <button type="button" class="btn btn-sm btn-outline-danger rounded-pill fw-semibold app-filter" data-filter="Contact">Contact</button>
+                                    </div>
+                                    <div class="col-md-5"><input type="search" id="appSearch" class="form-control form-control-sm rounded-pill" placeholder="Search..."></div>
+                                </div>
+                            </div>
+                            <div class="table-responsive">
+                                <table class="table table-hover align-middle mb-0 small">
+                                    <thead class="table-light">
+                                        <tr><th class="ps-3">Applicant</th><th>Type</th><th>Domain / Course</th><th>Phone</th><th>Date</th><th>Status</th><th class="text-end pe-3">Actions</th></tr>
+                                    </thead>
+                                    <tbody id="adminAppsBody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- DETAILS MODAL -->
+    <div class="modal fade" id="appDetailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-white border rounded-4 shadow-lg">
+                <div class="modal-header border-bottom">
+                    <h5 class="modal-title fw-bold"><i class="fa-solid fa-id-card text-danger me-2"></i>Application Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4" id="appDetailBody"></div>
+                <div class="modal-footer border-top">
+                    <button type="button" class="btn btn-outline-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./admin-store.js"></script>
+    <script src="./admin.js"></script>
+</body>
+
+</html>

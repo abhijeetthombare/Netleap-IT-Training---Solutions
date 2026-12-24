@@ -8,180 +8,60 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <style>
-        body {
-            background: #080808;
-            color: white;
-        }
-
-        .main {
-            background: radial-gradient(at bottom left, #ff5100, transparent 50%), #090909;
-            border: 4px solid #ff7040;
-            border-radius: 18px;
-            min-height: 95vh;
-            margin: 10px;
-        }
-
-        .navbar {
-            position: sticky;
-            top: 14px;
-            z-index: 1030;
-            background: #090909;
-            min-height: 85px;
-            border-radius: 12px;
-        }
-
-        /* .navbar:hover{
-            background: transparent;
-        } */
-
-        .navbar-brand {
-            color: white !important;
-        }
-
-        .nav-link {
-            color: white !important;
-            transition: 0.3s;
-        }
-
-        .nav-link:hover {
-            color: #ff7040 !important;
-        }
-
-        .navbar-toggler {
-            border-color: #ff7040;
-        }
-
-        .orange {
-            color: #ff7040;
-        }
-
-        .dashboard {
-            background: #111;
-            border: 1px solid #444;
-            border-radius: 12px;
-        }
-
-        .sidebar {
-            background: #191919;
-        }
-
-        .task {
-            background: #202020;
-            border: 1px solid #333;
-            border-radius: 8px;
-        }
-
-        .text-secondary {
-            color: #aaaaaa !important;
-        }
-
-        #founder img {
-            transition: 0.4s ease;
-        }
-
-        #founder img:hover {
-            transform: scale(1.02);
-        }
-
-        #founder a:hover {
-            color: #ff7040 !important;
-        }
-        .Students:hover {
-            transform: scale(1.02);
-            transition: 0.3s ease;
-            /* border-color: #ff7040;
-            transform: translateY(-5px); */
-            background-color: #f04c01;
-        }
-        .Certifications:hover {
-            transform: scale(1.02);
-            transition: 0.3s ease;
-             background-color: #f04c01;
-            /* border-color: #ff7040;
-            transform: translateY(-5px); */
-        }
-        .Internships:hover {
-            transform: scale(1.02);
-            transition: 0.3s ease;
-            background-color: #f04c01;
-            /* border-color: #ff7040;
-            transform: translateY(-5px); */
-        }
-        .Projects:hover {
-            transform: scale(1.02);
-            transition: 0.3s ease;
-            background-color: #f04c01;
-            /* border-color: #ff7040;
-            transform: translateY(-5px); */
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="bg-white text-dark">
 
-    <div class="main">
+    <div class="d-flex flex-column min-vh-100">
 
         <!-- NAVBAR -->
-        <nav class="navbar navbar-expand-lg navbar-dark p-3 p-lg-4">
+        <nav class="navbar navbar-expand-lg navbar-light sticky-top py-2 px-2 px-lg-0">
+            <div class="container navbar-glass border border-top-0 border-bottom rounded-4 shadow-sm py-2 px-3 px-lg-4"
+                style="border-top: 3px solid #1E3B2F !important;">
 
-            <div class="container-fluid">
-
-                <a class="navbar-brand fw-bold d-flex align-items-center gap-2 text-wrap" href="netleap.html">
-
-                    <img src="./assets/logo.png" alt="Netleap Logo" width="80" height="35" class="img-fluid rounded">
-
-                    <span class="fs-6 fs-lg-5">
-                        Netleap IT Training & Solutions
+                <a class="navbar-brand d-flex align-items-center gap-2 text-dark me-lg-3" href="netleap.html">
+                    <img src="./assets/logo.png" alt="Netleap Logo" class="brand-logo">
+                    <span class="d-flex flex-column lh-1">
+                        <span class="fw-bold fs-6 text-dark">Netleap<span class="text-danger">.</span></span>
+                        <small class="text-secondary fw-medium" style="font-size: 0.65rem; letter-spacing: 0.03em;">IT
+                            Training &amp; Solutions</small>
                     </span>
                 </a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <button class="navbar-toggler border-0 shadow-none bg-light rounded-3 p-2" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                    aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
                 <div class="collapse navbar-collapse" id="menu">
 
-                    <ul class="navbar-nav mx-auto text-center">
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="netleap.html">Home</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="about.html">About</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="Courses.html">Courses</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="gallery.html">Gallery</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="career.html">Career</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="events.html">Events</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact.html">Contact</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="internship.html">Internship</a>
-                        </li>
-
+                    <ul
+                        class="navbar-nav mx-auto text-center gap-1 my-3 my-lg-0 p-2 p-lg-1 bg-light border rounded-4 nav-pill-bar">
+                        <li class="nav-item"><a
+                                class="nav-link fw-semibold px-2 px-xl-3 py-1 rounded-pill bg-danger text-white shadow-sm active"
+                                aria-current="page" href="netleap.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="Courses.html">Courses</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="career.html">Career</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="internship.html">Internship</a></li>
                     </ul>
 
-                    <div class="text-center mt-3 mt-lg-0">
-                        <a href="#" class="btn btn-warning text-white fw-bold">
-                            <b style="color:#080808;">Get Started Free</b>
+                    <div class="text-center mt-2 mt-lg-0 ms-lg-3">
+                        <a href="contact.html"
+                            class="btn btn-danger rounded-pill fw-semibold px-4 py-2 shadow-sm text-nowrap">
+                            Get Started <i class="fa-solid fa-arrow-right ms-1 small"></i>
                         </a>
                     </div>
 
@@ -189,433 +69,818 @@
             </div>
         </nav>
 
+        <main class="flex-grow-1">
 
+            <!-- HERO SECTION -->
+            <section class="bg-white py-5">
+                <div class="container py-lg-4">
+                    <div class="row align-items-center g-5">
 
-        <!-- HERO SECTION -->
+                        <!-- LEFT CONTENT -->
+                        <div class="col-12 col-lg-6">
 
-        <section class="container-fluid px-3 px-md-4 py-4 py-lg-5">
+                            <span
+                                class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-3">
+                                Trusted IT Training Institute
+                            </span>
 
-            <div class="row align-items-center g-4 g-lg-5">
+                            <h1 class="display-4 fw-bold mb-3">
+                                Welcome to<br>
+                                <span class="text-danger">Netleap IT Training and Solutions</span>
+                            </h1>
 
-                <!-- LEFT CONTENT -->
+                            <p class="text-secondary fs-6 mb-4">
+                                NetLeap is Nashik's Top Most Trusted IT Training Institute,
+                                widely recognized as the Best and Leading destination for students to build a successful
+                                tech career. Known as the Most Famous hub for IT education, we empower learners with
+                                Global Tech Skills, Professional Excellence, and Career-Ready Training that makes us
+                                the Best Choice for aspiring professionals.
+                            </p>
 
-                <div class="col-12 col-lg-6">
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="contact.html" class="btn btn-danger btn-lg fw-semibold fs-6 px-4">
+                                    Get Started Free
+                                    <i class="fa-solid fa-arrow-right ms-2"></i>
+                                </a>
 
-                    <span class="badge border border-warning text-warning p-2 mb-3">
-                        First Impression
-                    </span>
+                                <button type="button" class="btn btn-outline-secondary btn-lg fw-semibold fs-6 px-4"
+                                    data-bs-toggle="modal" data-bs-target="#demoVideo">
+                                    <i class="fa-solid fa-play me-2 text-danger"></i>
+                                    Watch Demo
+                                </button>
+                            </div>
 
-                    <h1 class="display-4 fw-bold">
-                        Welcome to
-                        <br>
-                        <span class="orange">Netleap IT Training and Solutions</span>
-                    </h1>
+                            <!-- RATING -->
+                            <div class="d-flex align-items-center gap-3 mt-5 pt-2">
+                                <div class="avatar-stack d-flex align-items-center">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
+                                        class="rounded-circle border border-2 border-white shadow-sm object-fit-cover"
+                                        width="38" height="38" alt="Learner avatar">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
+                                        class="rounded-circle border border-2 border-white shadow-sm object-fit-cover"
+                                        width="38" height="38" alt="Learner avatar">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
+                                        class="rounded-circle border border-2 border-white shadow-sm object-fit-cover"
+                                        width="38" height="38" alt="Learner avatar">
+                                </div>
 
-                    <p class="text-secondary mt-3 text-white">
-                        NetLeap is Nashik’s Top Most Trusted IT Training Institute,
-                        widely recognized as the Best and Leading destination for students to build a successful tech
-                        career.
-                        Known as the Most Famous hub for IT education, we empower learners with Global Tech Skills,
-                        Professional Excellence,
-                        and Career-Ready Training that makes us the Best Choice for aspiring professionals.
-                    </p>
-
-                    <div class="d-flex flex-wrap gap-2 mt-3">
-
-                        <a href="#" class="btn btn-warning text-white fw-bold">
-                            Get Started Free
-                            <i class="fa-solid fa-arrow-right ms-2"></i>
-                        </a>
-
-                        <!-- WATCH DEMO BUTTON -->
-                        <button type="button" class="btn btn-outline-light" data-bs-toggle="modal"
-                            data-bs-target="#demoVideo">
-                            <i class="fa-solid fa-play me-2"></i>
-                            Watch Demo
-                        </button>
-
-                    </div>
-
-                    <!-- RATING -->
-
-                    <div class="d-flex align-items-center gap-3 mt-5">
-
-                        <div class="d-flex">
-
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
-                                class="rounded-circle border border-2" width="35" height="35">
-
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
-                                class="rounded-circle border border-2" width="35" height="35">
-
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
-                                class="rounded-circle border border-2" width="35" height="35">
+                                <div>
+                                    <div class="text-warning fw-bold small">
+                                        ★★★★★ <span class="text-dark ms-1">(4.9/5)</span>
+                                    </div>
+                                    <small class="text-secondary">
+                                        We've helped +1k companies & learners
+                                    </small>
+                                </div>
+                            </div>
 
                         </div>
 
-                        <div>
-                            <div class="text-warning">★★★★★ (4.9/5)</div>
-                            <small class="text-secondary">
-                                We've helped +1k companies
-                            </small>
+                        <!-- RIGHT DASHBOARD -->
+                        <div class="col-12 col-lg-6">
+                            <div class="card border rounded-4 shadow-lg overflow-hidden">
+                                <div class="d-flex flex-column flex-md-row">
+
+                                    <!-- SIDEBAR -->
+                                    <div class="bg-light border-end p-3 d-none d-md-block flex-shrink-0"
+                                        style="width: 32%;">
+                                        <h6 class="fw-bold mb-4">
+                                            <i class="fa-solid fa-bolt text-danger me-1"></i> Netleap
+                                        </h6>
+
+                                        <div class="nav flex-column gap-1 small mb-3">
+                                            <div class="px-2 py-1 rounded-2 bg-danger-subtle text-danger fw-semibold">
+                                                <i class="fa-solid fa-house me-2"></i>Home
+                                            </div>
+                                            <div class="px-2 py-1 text-secondary">
+                                                <i class="fa-solid fa-list-check me-2"></i>My Tasks
+                                            </div>
+                                            <div class="px-2 py-1 text-secondary">
+                                                <i class="fa-solid fa-bullseye me-2"></i>Goals
+                                            </div>
+                                            <div class="px-2 py-1 text-secondary">
+                                                <i class="fa-solid fa-users me-2"></i>Members
+                                            </div>
+                                        </div>
+
+                                        <hr class="my-3">
+
+                                        <div class="small fw-bold text-secondary mb-2">WORKSPACE</div>
+
+                                        <div class="small d-flex flex-column gap-2 text-dark">
+                                            <div><i class="fa-solid fa-circle text-danger me-2"
+                                                    style="font-size:0.55rem;"></i>Netleap Design</div>
+                                            <div><i class="fa-solid fa-circle text-primary me-2"
+                                                    style="font-size:0.55rem;"></i>Website Design</div>
+                                            <div><i class="fa-solid fa-circle text-info me-2"
+                                                    style="font-size:0.55rem;"></i>Mobile Design</div>
+                                            <div><i class="fa-solid fa-circle text-secondary me-2"
+                                                    style="font-size:0.55rem;"></i>Blank</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- DASHBOARD CONTENT -->
+                                    <div class="p-4 flex-grow-1 w-100 bg-white">
+
+                                        <div
+                                            class="d-flex justify-content-around border-bottom pb-3 mb-3 small fw-semibold text-secondary">
+                                            <span class="text-danger"><i
+                                                    class="fa-solid fa-table-columns me-1"></i>Board</span>
+                                            <span><i class="fa-solid fa-list me-1"></i>List</span>
+                                            <span><i class="fa-regular fa-calendar me-1"></i>Calendar</span>
+                                        </div>
+
+                                        <small class="text-secondary">Workspace / Netleap Design</small>
+                                        <h3 class="fw-bold fs-4 mt-1">Netleap Design</h3>
+
+                                        <!-- MEMBERS -->
+                                        <div class="avatar-stack d-flex align-items-center my-3">
+                                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
+                                                class="rounded-circle border border-2 border-white shadow-sm object-fit-cover"
+                                                width="30" height="30" alt="Member">
+                                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
+                                                class="rounded-circle border border-2 border-white shadow-sm object-fit-cover"
+                                                width="30" height="30" alt="Member">
+                                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
+                                                class="rounded-circle border border-2 border-white shadow-sm object-fit-cover"
+                                                width="30" height="30" alt="Member">
+                                        </div>
+
+                                        <!-- TASK CARDS -->
+                                        <div class="row g-3">
+
+                                            <div class="col-12 col-sm-6">
+                                                <div class="small fw-bold text-secondary mb-2">
+                                                    TODO <span
+                                                        class="badge bg-light text-dark border rounded-pill ms-1">2</span>
+                                                </div>
+
+                                                <div class="card border rounded-3 shadow-sm mb-2">
+                                                    <div class="card-body p-2">
+                                                        <strong class="small d-block">UX Adjustments</strong>
+                                                        <p class="text-secondary small mt-1 mb-2">Improve user interface
+                                                            and workflow.</p>
+                                                        <span
+                                                            class="badge bg-danger-subtle text-danger border border-danger-subtle rounded-pill">Research</span>
+                                                    </div>
+                                                </div>
+
+                                                <div class="card border rounded-3 shadow-sm">
+                                                    <div class="card-body p-2">
+                                                        <strong class="small d-block">Website Design</strong>
+                                                        <p class="text-secondary small mt-1 mb-0">Update landing page.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-12 col-sm-6">
+                                                <div class="small fw-bold text-secondary mb-2">
+                                                    IN WORK <span
+                                                        class="badge bg-light text-dark border rounded-pill ms-1">4</span>
+                                                </div>
+
+                                                <div class="card border rounded-3 shadow-sm mb-2">
+                                                    <div class="card-body p-2">
+                                                        <strong class="small d-block">Slack Integration</strong>
+                                                        <p class="text-secondary small mt-1 mb-2">Connect project with
+                                                            Slack.</p>
+                                                        <span
+                                                            class="badge bg-danger-subtle text-danger border border-danger-subtle rounded-pill">Development</span>
+                                                    </div>
+                                                </div>
+
+                                                <div class="card border rounded-3 shadow-sm">
+                                                    <div class="card-body p-2">
+                                                        <strong class="small d-block">Mobile App</strong>
+                                                        <p class="text-secondary small mt-1 mb-0">Build mobile
+                                                            experience.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
                         </div>
 
                     </div>
-
                 </div>
+            </section>
 
+            <!-- FOUNDER SECTION -->
+            <section class="bg-light border-top border-bottom py-5" id="founder">
+                <div class="container py-3">
+                    <div class="text-center mb-5">
+                        <span
+                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2">
+                            Meet Our Founder
+                        </span>
 
-                <!-- RIGHT DASHBOARD -->
+                        <h2 class="fw-bold display-6 mt-3">
+                            A Vision Behind <span class="text-danger">NetLeap</span>
+                        </h2>
 
-                <div class="col-12 col-lg-6">
+                        <p class="text-secondary mb-0">
+                            Leadership, passion and commitment towards building careers.
+                        </p>
+                    </div>
 
-                    <div class="dashboard d-flex flex-column flex-md-row overflow-hidden shadow-lg">
+                    <div class="row align-items-center g-5">
 
-                        <!-- SIDEBAR -->
+                        <!-- Founder Image -->
+                        <div class="col-lg-5 text-center">
+                            <div class="p-2 bg-white border rounded-4 shadow-sm d-inline-block">
+                                <img src="./assets/founder.webp" alt="NetLeap Founder - Mrs. Mrunal Dahale"
+                                    class="img-fluid rounded-4 object-fit-cover founder-img">
+                            </div>
+                        </div>
 
-                        <div class="sidebar p-3 d-none d-md-block flex-shrink-0" style="width:30%">
-
-                            <h6 class="fw-bold mb-4">
-                                <i class="fa-solid fa-bolt orange"></i>
-                                Netleap
+                        <!-- Founder Information -->
+                        <div class="col-lg-7">
+                            <h6 class="text-danger fw-bold text-uppercase mb-2">
+                                Founder & Director
                             </h6>
 
-                            <div class="small text-secondary lh-lg">
+                            <h2 class="fw-bold display-6 mb-3">
+                                Mrs. Mrunal Dahale
+                            </h2>
 
-                                <p><i class="fa-solid fa-house me-2"></i>Home</p>
+                            <p class="text-secondary lh-lg">
+                                We have a vision to offer high-quality and best training services to individuals and the
+                                corporate sector in the field of IT Infrastructure Management. Our programs cover core
+                                and advanced skills in administering Red Hat Enterprise Linux for commercially critical
+                                roles. Netleap IT Training & Solutions provides quality, industry-oriented IT training
+                                tailored to future IT needs, including Hardware/Networking, Cisco, Redhat Linux, AWS,
+                                Virtualization, and more. We ensure real-time learning with practical environments and
+                                globally recognized certifications.
+                            </p>
 
-                                <p><i class="fa-solid fa-list-check me-2"></i>My Tasks</p>
+                            <p class="text-secondary lh-lg">
+                                Her mission is to empower students through industry-oriented
+                                training, practical learning and continuous career guidance.
+                            </p>
 
-                                <p><i class="fa-solid fa-bullseye me-2"></i>Goals</p>
-
-                                <p><i class="fa-solid fa-users me-2"></i>Members</p>
-
-                                <hr>
-
-                                WORKSPACE
-
-                                <p class="mt-3">🟠 Netleap Design</p>
-                                <p>🔵 Website Design</p>
-                                <p>🟣 Mobile Design</p>
-                                <p>⚪ Blank</p>
-
+                            <!-- Quote -->
+                            <div class="p-3 bg-danger-subtle border-start border-4 border-danger rounded-end-3 mt-4">
+                                <p class="fst-italic fw-medium text-dark mb-0">
+                                    "Education is not just about learning skills;
+                                    it's about creating opportunities and building futures."
+                                </p>
                             </div>
 
-                        </div>
-
-
-                        <!-- DASHBOARD CONTENT -->
-
-                        <div class="p-3 flex-grow-1 w-100">
-
-                            <div
-                                class="d-flex justify-content-around border-bottom border-secondary pb-3 small text-secondary">
-
-                                <span class="orange">▦ Board</span>
-                                <span>☷ List</span>
-                                <span>▣ Calendar</span>
-
+                            <!-- Social Links -->
+                            <div class="d-flex gap-2 mt-4">
+                                <a href="#" class="btn btn-outline-secondary rounded-3" aria-label="LinkedIn">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-secondary rounded-3" aria-label="Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-secondary rounded-3" aria-label="Facebook">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
                             </div>
-
-                            <small class="text-secondary">
-                                Workspace / Netleap Design
-                            </small>
-
-                            <h3 class="fw-bold fs-4">
-                                Netleap Design
-                            </h3>
-
-                            <!-- MEMBERS -->
-
-                            <div class="my-3">
-
-                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
-                                    class="rounded-circle" width="28" height="28">
-
-                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10"
-                                    class="rounded-circle" width="28" height="28">
-
-                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLmdDY6FRXONyY6TKOFGN81ZBQjnyyeMYqDnbqSRR4A&s=10   "
-                                    class="rounded-circle" width="28" height="28">
-
-                            </div>
-
-
-                            <!-- TASK CARDS -->
-
-                            <div class="row g-2">
-
-                                <div class="col-12 col-sm-6">
-
-                                    <h6 class="small">TODO 2</h6>
-
-                                    <div class="task p-2 mb-2">
-
-                                        <strong class="small">UX Adjustments</strong>
-
-                                        <p class="text-secondary small mt-2">
-                                            Improve user interface and workflow.
-                                        </p>
-
-                                        <span class="orange small">Research</span>
-
-                                    </div>
-
-                                    <div class="task p-2">
-
-                                        <strong class="small">Website Design</strong>
-
-                                        <p class="text-secondary small">
-                                            Update landing page.
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-
-                                <div class="col-12 col-sm-6">
-
-                                    <h6 class="small">IN WORK 4</h6>
-
-                                    <div class="task p-2 mb-2">
-
-                                        <strong class="small">Slack Integration</strong>
-
-                                        <p class="text-secondary small mt-2">
-                                            Connect project with Slack.
-                                        </p>
-
-                                        <span class="orange small">Development</span>
-
-                                    </div>
-
-                                    <div class="task p-2">
-
-                                        <strong class="small">Mobile App</strong>
-
-                                        <p class="text-secondary small">
-                                            Build mobile experience.
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-                            </div>
-
                         </div>
 
                     </div>
-
                 </div>
+            </section>
 
-            </div>
+            <!-- ACHIEVEMENTS SECTION -->
+            <section class="bg-white py-5">
+                <div class="container py-3">
+                    <div class="card border border-top border-4 border-danger rounded-4 shadow-sm p-4 p-lg-5"
+                        style="border-color: #dee2e6 #dee2e6 #dee2e6 #dee2e6 !important; border-top-color: #1E3B2F !important;">
+                        <div class="row align-items-center g-4 g-lg-5">
 
-        </section>
+                            <!-- Left Side -->
+                            <div class="col-12 col-lg-5">
+                                <div class="d-inline-flex align-items-center justify-content-center rounded-4 bg-danger-subtle text-danger border border-danger-subtle mb-3"
+                                    style="width:64px;height:64px;">
+                                    <i class="fa-solid fa-trophy fs-3"></i>
+                                </div>
+                                <h2 class="fw-bold mb-3">Our <span class="text-danger">Achievements</span></h2>
+                                <p class="text-secondary mb-4">
+                                    Our students have successfully completed 350+ internships and delivered 120+
+                                    real-world projects in collaboration with 15+ industry partners. We are committed to
+                                    providing hands-on experience and practical skills to prepare students for the IT
+                                    industry.
+                                </p>
+                                <a href="contact.html" class="btn btn-danger fw-semibold px-4">
+                                    <i class="fa-solid fa-phone me-2"></i>Call for any query!
+                                </a>
+                            </div>
 
-        <!-- VIDEO MODAL -->
+                            <!-- Right Side -->
+                            <div class="col-12 col-lg-7">
+                                <div class="row g-3">
+                                    <div class="col-12 col-sm-6">
+                                        <div class="p-4 bg-light border rounded-4 h-100 stat-hover">
+                                            <i class="fa-solid fa-graduation-cap fa-2x text-danger"></i>
+                                            <div class="fs-2 fw-bold text-dark mt-2">1000+</div>
+                                            <p class="text-secondary mb-0 small fw-medium">Students Trained</p>
+                                        </div>
+                                    </div>
 
-        <div class="modal fade" id="demoVideo" tabindex="-1" aria-hidden="true">
+                                    <div class="col-12 col-sm-6">
+                                        <div class="p-4 bg-light border rounded-4 h-100 stat-hover">
+                                            <i class="fa-solid fa-award fa-2x text-danger"></i>
+                                            <div class="fs-2 fw-bold text-dark mt-2">100+</div>
+                                            <p class="text-secondary mb-0 small fw-medium">Certifications Issued</p>
+                                        </div>
+                                    </div>
 
-            <div class="modal-dialog modal-dialog-centered modal-lg">
+                                    <div class="col-12 col-sm-6">
+                                        <div class="p-4 bg-light border rounded-4 h-100 stat-hover">
+                                            <i class="fa-solid fa-briefcase fa-2x text-danger"></i>
+                                            <div class="fs-2 fw-bold text-dark mt-2">350+</div>
+                                            <p class="text-secondary mb-0 small fw-medium">Internships Completed</p>
+                                        </div>
+                                    </div>
 
-                <div class="modal-content bg-dark border border-secondary">
+                                    <div class="col-12 col-sm-6">
+                                        <div class="p-4 bg-light border rounded-4 h-100 stat-hover">
+                                            <i class="fa-solid fa-diagram-project fa-2x text-danger"></i>
+                                            <div class="fs-2 fw-bold text-dark mt-2">120+</div>
+                                            <p class="text-secondary mb-0 small fw-medium">Real World Projects</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                    <div class="modal-header border-secondary">
-
-                        <h5 class="modal-title text-white">
-                            <i class="fa-solid fa-play text-warning me-2"></i>
-                            Netleap Demo Video
-                        </h5>
-
-                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
-
-                    </div>
-
-                    <div class="modal-body p-2">
-
-                        <video id="netleapVideo" class="w-100 rounded" controls playsinline preload="metadata">
-
-                            <source src="./assets/netleap_audio.mp4" type="video/mp4">
-
-                            Your browser does not support video.
-
-                        </video>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <!-- VIDEO PLAY AND STOP SCRIPT -->
-
-        <script>
-
-            const videoModal = document.getElementById('demoVideo');
-            const video = document.getElementById('netleapVideo');
-
-            // Play video when modal opens
-            videoModal.addEventListener('shown.bs.modal', function () {
-
-                video.play().catch(function (error) {
-                    console.log("Click the video play button:", error);
-                });
-
-            });
-
-            // Stop video when modal closes
-            videoModal.addEventListener('hidden.bs.modal', function () {
-
-                video.pause();
-                video.currentTime = 0;
-
-            });
-
-        </script>
-
-        <br><br>
-
-        <!-- FOUNDER SECTION -->
-        <section class="container py-5" id="founder">
-            <div class="text-center mb-5">
-                <span class="badge rounded-pill px-3 py-2" style="background:#ff7040;color:#080808;">
-                    MEET OUR FOUNDER
-                </span>
-
-                <h2 class="fw-bold text-white mt-3">
-                    A Vision Behind <span style="color:#ff7040;">NetLeap</span>
-                </h2>
-
-                <p class="text-secondary">
-                    Leadership, passion and commitment towards building careers.
-                </p>
-            </div>
-
-            <div class="row align-items-center g-4">
-
-                <!-- Founder Image -->
-                <div class="col-lg-5 text-center">
-                    <div class="p-2 rounded-4" style="border:2px solid #ff7040; display:inline-block;">
-
-                        <img src="./assets/founder.webp" alt="NetLeap Founder" class="img-fluid rounded-4" style="width:100%; max-width:380px;
-                            height:430px; object-fit:cover;">
+                        </div>
                     </div>
                 </div>
+            </section>
 
-                <!-- Founder Information -->
-                <div class="col-lg-7">
-                    <h5 style="color:#ff7040; letter-spacing:2px;">
-                        FOUNDER & DIRECTOR
-                    </h5>
+            <!-- OUR STUDENTS PLACED IN SECTION -->
+            <section class="bg-light border-top py-5">
+                <div class="container py-3">
 
-                    <h2 class="text-white fw-bold mt-2">
-                        Mrs. Mrunal Dahale
-                    </h2>
-
-                    <p class="text-secondary mt-3" style="line-height:1.9;">
-                        We have a vision to offer high-quality and best training services to individuals and the
-                        corporate
-                        sector in the field of IT Infrastructure Management. Our programs cover core and advanced skills
-                        in
-                        administering Red Hat Enterprise Linux for commercially critical roles. Netleap IT Training &
-                        Solutions provides quality, industry-oriented IT training tailored to future IT needs, including
-                        Hardware/Networking, Cisco, Redhat Linux, AWS, Virtualization, and more. We ensure real-time
-                        learning with practical environments and globally recognized certifications.
-                    </p>
-
-                    <p class="text-secondary" style="line-height:1.9;">
-                        Her mission is to empower students through industry-oriented
-                        training, practical learning and continuous career guidance.
-                    </p>
-
-                    <!-- Quote -->
-                    <div class="p-3 rounded-3 mt-4" style="background:#151515;
-                        border-left:4px solid #ff7040;">
-                        <p class="text-white fst-italic mb-0">
-                            "Education is not just about learning skills;
-                            it's about creating opportunities and building futures."
+                    <div class="text-center mb-5">
+                        <span
+                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-2">
+                            <i class="fa-solid fa-building-columns me-1"></i> Placement Partners
+                        </span>
+                        <h2 class="fw-bold display-6 mt-2">
+                            Our Students <span class="text-danger">Placed In</span>
+                        </h2>
+                        <p class="text-secondary mx-auto mb-0" style="max-width: 600px;">
+                            Our graduates are building successful IT careers at leading global technology companies and
+                            fast-growing startups.
                         </p>
                     </div>
 
-                    <!-- Social Links -->
-                    <div class="d-flex gap-3 mt-4">
-                        <a href="#" class="text-white fs-4">
-                            <i class="fa-brands fa-linkedin"></i>
-                        </a>
-                        <a href="#" class="text-white fs-4">
-                            <i class="fa-brands fa-instagram"></i>
-                        </a>
-                        <a href="#" class="text-white fs-4">
-                            <i class="fa-brands fa-facebook"></i>
+                    <div class="card bg-white border rounded-4 shadow-sm p-3 p-md-4 overflow-hidden">
+
+                        <!-- Row 1: Right to Left (Seamless Infinite) -->
+                        <div class="marquee-wrap py-2 mb-2">
+                            <div class="marquee-track align-items-center" id="placedTrack1">
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-brands fa-microsoft text-primary fs-3"></i>
+                                    <span class="fw-bold fs-5 text-dark">Microsoft</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-brands fa-amazon text-warning fs-3"></i>
+                                    <span class="fw-bold fs-5 text-dark">Amazon</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-brands fa-google text-danger fs-3"></i>
+                                    <span class="fw-bold fs-5 text-dark">Google</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-brands fa-redhat text-danger fs-3"></i>
+                                    <span class="fw-bold fs-5 text-dark">Red Hat</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-building text-primary fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">TCS</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-code text-info fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">Infosys</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-network-wired text-success fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">Cisco</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-microchip text-dark fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">IBM</span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Row 2: Left to Right (Seamless Infinite) -->
+                        <div class="marquee-wrap py-2">
+                            <div class="marquee-track reverse align-items-center" id="placedTrack2">
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-globe text-primary fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">Wipro</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-layer-group text-info fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">Capgemini</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-laptop-code text-primary fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">Cognizant</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-chevron-right text-danger fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">Accenture</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-gears text-danger fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">Tech Mahindra</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-server text-primary fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">HCLTech</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-database text-danger fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">Oracle</span>
+                                </div>
+
+                                <div
+                                    class="d-inline-flex align-items-center gap-2 bg-white border rounded-4 shadow-sm px-4 py-3 card-hover flex-shrink-0 text-nowrap me-3">
+                                    <i class="fa-solid fa-chart-pie text-success fs-4"></i>
+                                    <span class="fw-bold fs-5 text-dark">Deloitte</span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <a href="contact.html" class="btn btn-outline-danger rounded-pill fw-semibold px-4">
+                            Start Your Placement Journey <i class="fa-solid fa-arrow-right ms-2"></i>
                         </a>
                     </div>
+
                 </div>
+            </section>
 
-            </div>
-        </section>
+            <!-- OUR PLACED STUDENTS / MEET OUR ACHIEVERS SECTION -->
+            <section class="bg-white border-top py-5" id="placed-students">
+                <div class="container py-3">
+                    <div class="text-center mb-5">
+                        <span
+                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-2">
+                            <i class="fa-solid fa-trophy me-1"></i> Our Placed Students
+                        </span>
+                        <h2 class="fw-bold display-6 mt-2">
+                            Meet Our <span class="text-danger">Achievers</span>
+                        </h2>
+                        <p class="text-secondary mx-auto mb-0" style="max-width: 620px;">
+                            Celebrating learners who transformed their skills through hands-on training at NetLeap and
+                            launched successful IT careers.
+                        </p>
+                    </div>
 
-        <!-- Achievement Section -->
-        <section class="py-5">
+                    <div class="card bg-light border rounded-4 shadow-sm p-3 p-md-4 marquee-wrap">
+                        <div class="marquee-track py-2" id="achieversTrack">
+
+                                <!-- Achiever 1 -->
+                                <div class="card border rounded-4 shadow-sm card-hover text-center flex-shrink-0 text-wrap me-4"
+                                    style="width: 265px;">
+                                    <div class="card-body p-4 d-flex flex-column align-items-center">
+                                        <div class="position-relative mb-3">
+                                            <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle"
+                                                style="width:90px;height:90px;">
+                                                <i class="fa-solid fa-user-graduate fs-1"></i>
+                                            </div>
+                                            <span
+                                                class="position-absolute bottom-0 end-0 badge rounded-pill bg-success border border-2 border-white px-2 py-1"
+                                                style="font-size:0.65rem;">
+                                                <i class="fa-solid fa-check"></i> Placed
+                                            </span>
+                                        </div>
+                                        <h5 class="fw-bold mb-1">Student Name</h5>
+                                        <span
+                                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-2">
+                                            Full Stack Developer
+                                        </span>
+                                        <div class="small fw-semibold text-dark mb-2">
+                                            <i class="fa-solid fa-building text-danger me-1"></i> Company Name
+                                        </div>
+                                        <p class="text-secondary small fst-italic mb-3">
+                                            "Add placed student photo, company &amp; short success story here."
+                                        </p>
+                                        <div class="mt-auto pt-2 border-top w-100 small text-secondary">
+                                            <i class="fa-solid fa-briefcase text-danger me-1"></i> Package / Batch
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Achiever 2 -->
+                                <div class="card border rounded-4 shadow-sm card-hover text-center flex-shrink-0 text-wrap me-4"
+                                    style="width: 265px;">
+                                    <div class="card-body p-4 d-flex flex-column align-items-center">
+                                        <div class="position-relative mb-3">
+                                            <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle"
+                                                style="width:90px;height:90px;">
+                                                <i class="fa-solid fa-user-graduate fs-1"></i>
+                                            </div>
+                                            <span
+                                                class="position-absolute bottom-0 end-0 badge rounded-pill bg-success border border-2 border-white px-2 py-1"
+                                                style="font-size:0.65rem;">
+                                                <i class="fa-solid fa-check"></i> Placed
+                                            </span>
+                                        </div>
+                                        <h5 class="fw-bold mb-1">Student Name</h5>
+                                        <span
+                                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-2">
+                                            Cloud Engineer
+                                        </span>
+                                        <div class="small fw-semibold text-dark mb-2">
+                                            <i class="fa-solid fa-building text-danger me-1"></i> Company Name
+                                        </div>
+                                        <p class="text-secondary small fst-italic mb-3">
+                                            "Add placed student photo, company &amp; short success story here."
+                                        </p>
+                                        <div class="mt-auto pt-2 border-top w-100 small text-secondary">
+                                            <i class="fa-solid fa-briefcase text-danger me-1"></i> Package / Batch
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Achiever 3 -->
+                                <div class="card border rounded-4 shadow-sm card-hover text-center flex-shrink-0 text-wrap me-4"
+                                    style="width: 265px;">
+                                    <div class="card-body p-4 d-flex flex-column align-items-center">
+                                        <div class="position-relative mb-3">
+                                            <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle"
+                                                style="width:90px;height:90px;">
+                                                <i class="fa-solid fa-user-graduate fs-1"></i>
+                                            </div>
+                                            <span
+                                                class="position-absolute bottom-0 end-0 badge rounded-pill bg-success border border-2 border-white px-2 py-1"
+                                                style="font-size:0.65rem;">
+                                                <i class="fa-solid fa-check"></i> Placed
+                                            </span>
+                                        </div>
+                                        <h5 class="fw-bold mb-1">Student Name</h5>
+                                        <span
+                                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-2">
+                                            Python Developer
+                                        </span>
+                                        <div class="small fw-semibold text-dark mb-2">
+                                            <i class="fa-solid fa-building text-danger me-1"></i> Company Name
+                                        </div>
+                                        <p class="text-secondary small fst-italic mb-3">
+                                            "Add placed student photo, company &amp; short success story here."
+                                        </p>
+                                        <div class="mt-auto pt-2 border-top w-100 small text-secondary">
+                                            <i class="fa-solid fa-briefcase text-danger me-1"></i> Package / Batch
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Achiever 4 -->
+                                <div class="card border rounded-4 shadow-sm card-hover text-center flex-shrink-0 text-wrap me-4"
+                                    style="width: 265px;">
+                                    <div class="card-body p-4 d-flex flex-column align-items-center">
+                                        <div class="position-relative mb-3">
+                                            <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle"
+                                                style="width:90px;height:90px;">
+                                                <i class="fa-solid fa-user-graduate fs-1"></i>
+                                            </div>
+                                            <span
+                                                class="position-absolute bottom-0 end-0 badge rounded-pill bg-success border border-2 border-white px-2 py-1"
+                                                style="font-size:0.65rem;">
+                                                <i class="fa-solid fa-check"></i> Placed
+                                            </span>
+                                        </div>
+                                        <h5 class="fw-bold mb-1">Student Name</h5>
+                                        <span
+                                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-2">
+                                            Data Analyst
+                                        </span>
+                                        <div class="small fw-semibold text-dark mb-2">
+                                            <i class="fa-solid fa-building text-danger me-1"></i> Company Name
+                                        </div>
+                                        <p class="text-secondary small fst-italic mb-3">
+                                            "Add placed student photo, company &amp; short success story here."
+                                        </p>
+                                        <div class="mt-auto pt-2 border-top w-100 small text-secondary">
+                                            <i class="fa-solid fa-briefcase text-danger me-1"></i> Package / Batch
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Achiever 5 -->
+                                <div class="card border rounded-4 shadow-sm card-hover text-center flex-shrink-0 text-wrap me-4"
+                                    style="width: 265px;">
+                                    <div class="card-body p-4 d-flex flex-column align-items-center">
+                                        <div class="position-relative mb-3">
+                                            <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle"
+                                                style="width:90px;height:90px;">
+                                                <i class="fa-solid fa-user-graduate fs-1"></i>
+                                            </div>
+                                            <span
+                                                class="position-absolute bottom-0 end-0 badge rounded-pill bg-success border border-2 border-white px-2 py-1"
+                                                style="font-size:0.65rem;">
+                                                <i class="fa-solid fa-check"></i> Placed
+                                            </span>
+                                        </div>
+                                        <h5 class="fw-bold mb-1">Student Name</h5>
+                                        <span
+                                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-2">
+                                            Java Developer
+                                        </span>
+                                        <div class="small fw-semibold text-dark mb-2">
+                                            <i class="fa-solid fa-building text-danger me-1"></i> Company Name
+                                        </div>
+                                        <p class="text-secondary small fst-italic mb-3">
+                                            "Add placed student photo, company &amp; short success story here."
+                                        </p>
+                                        <div class="mt-auto pt-2 border-top w-100 small text-secondary">
+                                            <i class="fa-solid fa-briefcase text-danger me-1"></i> Package / Batch
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Achiever 6 -->
+                                <div class="card border rounded-4 shadow-sm card-hover text-center flex-shrink-0 text-wrap me-4"
+                                    style="width: 265px;">
+                                    <div class="card-body p-4 d-flex flex-column align-items-center">
+                                        <div class="position-relative mb-3">
+                                            <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle"
+                                                style="width:90px;height:90px;">
+                                                <i class="fa-solid fa-user-graduate fs-1"></i>
+                                            </div>
+                                            <span
+                                                class="position-absolute bottom-0 end-0 badge rounded-pill bg-success border border-2 border-white px-2 py-1"
+                                                style="font-size:0.65rem;">
+                                                <i class="fa-solid fa-check"></i> Placed
+                                            </span>
+                                        </div>
+                                        <h5 class="fw-bold mb-1">Student Name</h5>
+                                        <span
+                                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-2">
+                                            Cyber Security Analyst
+                                        </span>
+                                        <div class="small fw-semibold text-dark mb-2">
+                                            <i class="fa-solid fa-building text-danger me-1"></i> Company Name
+                                        </div>
+                                        <p class="text-secondary small fst-italic mb-3">
+                                            "Add placed student photo, company &amp; short success story here."
+                                        </p>
+                                        <div class="mt-auto pt-2 border-top w-100 small text-secondary">
+                                            <i class="fa-solid fa-briefcase text-danger me-1"></i> Package / Batch
+                                        </div>
+                                    </div>
+                                </div>
+
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-5">
+                        <a href="Courses.html" class="btn btn-danger rounded-pill fw-semibold px-4 shadow-sm">
+                            Explore Courses &amp; Start Learning <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="bg-light border-top pt-5 pb-3 mt-auto">
             <div class="container">
-                <div style="border: 5px solid #f04c01; border-radius: 10px; padding: 20px;" class="row mx-n2">
-                    <!-- Left Side -->
-                    <div class="col-sm-6">
-                        <i class="fa-solid fa-trophy fa-3x text-warning"></i>
-                        <h1 class="text-white mt-2"><b>Our Achievements</b></h1>
-                        <p class="text-white">
-                            Our students have successfully completed 350+ internships and delivered 120+ real-world
-                            projects in collaboration with 15+ industry partners. We are committed to providing hands-on
-                            experience and practical skills to prepare students for the IT industry.
+                <div class="row g-4">
+                    <div class="col-12 col-lg-4">
+                        <a href="netleap.html" class="d-inline-flex align-items-center mb-3 text-decoration-none">
+                            <img src="./assets/logo.png" alt="Netleap Logo" class="brand-logo">
+                        </a>
+                        <p class="text-secondary small mb-0" style="max-width: 320px;">
+                            Empowering aspiring IT professionals with practical training, real-world projects, and
+                            industry-recognized certifications.
                         </p>
-                        <button class="btn btn-warning text-white fw-bold">
-                            <b style="color:#080808;">Call for any query!</b>
-                        </button>
                     </div>
-
-                    <!-- Right Side -->
-                    <div class="col-sm-6">
-                        <div class="row g-3">
-                            <div class="col-sm-6">
-                                <div class="Students" style="border:1px solid #ccc; padding:20px; border-radius:10px;">
-                                    <i class="fa-solid fa-graduation-cap fa-2x"></i>
-                                    <p>1000+ Students Trained</p>
-                                </div>
-                            </div>
-
-                            <div class="col-sm-6">
-                                <div class="Certifications" style="border:1px solid #ccc; padding:20px; border-radius:10px;">
-                                    <i class="fa-solid fa-award fa-2x"></i>
-                                    <p>100+ Certifications Issued</p>
-                                </div>
-                            </div>
-
-                            <div class="col-sm-6">
-                                <div class="Internships" style="border:1px solid #ccc; padding:20px; border-radius:10px;">
-                                    <i class="fa-solid fa-briefcase fa-2x"></i>
-                                    <p>350+ Internships Completed</p>
-                                </div>
-                            </div>
-
-                            <div class="col-sm-6">
-                                <div class="Projects" style="border:1px solid #ccc; padding:20px; border-radius:10px;">
-                                    <i class="fa-solid fa-diagram-project fa-2x"></i>
-                                    <p>120+ Real World Projects</p>
-                                </div>
-                            </div>
-
-                        </div>
+                    <div class="col-6 col-lg-2">
+                        <h6 class="fw-bold mb-3">Quick Links</h6>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small">
+                            <li><a class="text-secondary text-decoration-none" href="netleap.html">Home</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="about.html">About</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="Courses.html">Courses</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="internship.html">Internship</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-2">
+                        <h6 class="fw-bold mb-3">Explore</h6>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small">
+                            <li><a class="text-secondary text-decoration-none" href="gallery.html">Gallery</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="career.html">Career</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="events.html">Events</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <h6 class="fw-bold mb-3">Get In Touch</h6>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small text-secondary">
+                            <li><i class="fa-solid fa-phone text-danger me-2"></i>8766939070</li>
+                            <li><i class="fa-solid fa-envelope text-danger me-2"></i>nitssambhajinagar@gmail.com</li>
+                            <li><i class="fa-solid fa-location-dot text-danger me-2"></i>Chhatrapati Sambhaji Nagar &
+                                Sangamner, Maharashtra</li>
+                        </ul>
                     </div>
                 </div>
+                <div
+                    class="border-top mt-4 pt-3 d-flex flex-column flex-sm-row align-items-center justify-content-between gap-2 text-secondary small">
+                    <span>© 2026 Netleap IT Training &amp; Solutions. All rights reserved.</span>
+                    <a href="admin.html" class="text-secondary text-decoration-none fw-medium"><i
+                            class="fa-solid fa-gauge-high text-danger me-1"></i>Admin Panel</a>
+                </div>
             </div>
-        </section>
-        <!-- BOOTSTRAP JS -->
+        </footer>
 
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </div>
 
+    <!-- VIDEO MODAL -->
+    <div class="modal fade" id="demoVideo" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-white border rounded-4 shadow-lg">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">
+                        <i class="fa-solid fa-play text-danger me-2"></i>
+                        Netleap Demo Video
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-3">
+                    <video id="netleapVideo" class="w-100 rounded-3 border" controls playsinline preload="metadata">
+                        <source src="./assets/netleap_audio.mp4" type="video/mp4">
+                        Your browser does not support video.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIDEO PLAY AND STOP SCRIPT -->
+    <script>
+        const videoModal = document.getElementById('demoVideo');
+        const video = document.getElementById('netleapVideo');
+
+        videoModal.addEventListener('shown.bs.modal', function () {
+            video.play().catch(function (error) {
+                console.log("Click the video play button:", error);
+            });
+        });
+
+        videoModal.addEventListener('hidden.bs.modal', function () {
+            video.pause();
+            video.currentTime = 0;
+        });
+        // Seamless infinite loops for Placed Companies & Achievers cards (zero gap)
+        ['placedTrack1', 'placedTrack2', 'achieversTrack'].forEach(function (id) {
+            const track = document.getElementById(id);
+            if (track) track.innerHTML += track.innerHTML;
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./chatbot.js"></script>
 </body>
 
 </html>

@@ -8,139 +8,60 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <style>
-        body {
-            background: #080808;
-            color: white;
-            /* padding-top: 100px; */
-        }
-
-        .main {
-            background: radial-gradient(at bottom left, #ff5100, transparent 50%), #090909;
-            border: 4px solid #ff7040;
-            border-radius: 18px;
-            min-height: 95vh;
-            margin: 10px;
-        }
-
-        .navbar {
-            position: sticky;
-            top: 14px;
-            z-index: 1030;
-            background: #090909;
-            min-height: 85px;
-            border-radius: 12px;
-        }
-
-        .navbar-brand {
-            color: white !important;
-        }
-
-        .nav-link {
-            color: white !important;
-            transition: 0.3s;
-        }
-
-        .nav-link:hover {
-            color: #ff7040 !important;
-        }
-
-        .navbar-toggler {
-            border-color: #ff7040;
-        }
-
-        .about-card {
-            background: #151515;
-            border: 1px solid #444;
-            border-radius: 12px;
-            transition: 0.3s ease;
-        }
-
-        .about-card:hover {
-            border-color: #ff7040;
-            transform: translateY(-5px);
-        }
-
-        .about-icon {
-            color: #ff7040;
-        }
-
-        .text-secondary {
-            color: #aaaaaa !important;
-        }
-
-        .btn-warning:hover {
-            background: #fb9107;
-            border-color: #fb9107;
-        }
-    </style>
-
+    <link rel="stylesheet" href="./style.css">
 </head>
 
-<body>
+<body class="bg-white text-dark">
 
-    <!-- NAVBAR -->
-    <div class="main">
+    <div class="d-flex flex-column min-vh-100">
 
-        <nav class="navbar navbar-expand-lg navbar-dark p-3 p-lg-4">
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-light sticky-top py-2 px-2 px-lg-0">
+            <div class="container navbar-glass border border-top-0 border-bottom rounded-4 shadow-sm py-2 px-3 px-lg-4"
+                style="border-top: 3px solid #1E3B2F !important;">
 
-            <div class="container-fluid">
-
-                <a class="navbar-brand fw-bold d-flex align-items-center gap-2 text-wrap" href="netleap.html">
-
-                    <img src="./assets/logo.png" alt="Netleap Logo" width="80" height="35" class="img-fluid rounded">
-
-                    <span class="fs-6 fs-lg-5">
-                        Netleap IT Training & Solutions
+                <a class="navbar-brand d-flex align-items-center gap-2 text-dark me-lg-3" href="netleap.html">
+                    <img src="./assets/logo.png" alt="Netleap Logo" class="brand-logo">
+                    <span class="d-flex flex-column lh-1">
+                        <span class="fw-bold fs-6 text-dark">Netleap<span class="text-danger">.</span></span>
+                        <small class="text-secondary fw-medium" style="font-size: 0.65rem; letter-spacing: 0.03em;">IT
+                            Training &amp; Solutions</small>
                     </span>
                 </a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <button class="navbar-toggler border-0 shadow-none bg-light rounded-3 p-2" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                    aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
                 <div class="collapse navbar-collapse" id="menu">
 
-                    <ul class="navbar-nav mx-auto text-center">
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="netleap.html">Home</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="about.html">About</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="Courses.html">Courses</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="gallery.html">Gallery</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="career.html">Career</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="events.html">Events</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact.html">Contact</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="internship.html">Internship</a>
-                        </li>
-
+                    <ul
+                        class="navbar-nav mx-auto text-center gap-1 my-3 my-lg-0 p-2 p-lg-1 bg-light border rounded-4 nav-pill-bar">
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="netleap.html">Home</a></li>
+                        <li class="nav-item"><a
+                                class="nav-link fw-semibold px-2 px-xl-3 py-1 rounded-pill bg-danger text-white shadow-sm active"
+                                aria-current="page" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="Courses.html">Courses</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="career.html">Career</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill"
+                                href="internship.html">Internship</a></li>
                     </ul>
 
-                    <div class="text-center mt-3 mt-lg-0">
-                        <a href="#" class="btn btn-warning text-white fw-bold">
-                            <b style="color:#080808;">Get Started Free</b>
+                    <div class="text-center mt-2 mt-lg-0 ms-lg-3">
+                        <a href="contact.html"
+                            class="btn btn-danger rounded-pill fw-semibold px-4 py-2 shadow-sm text-nowrap">
+                            Get Started <i class="fa-solid fa-arrow-right ms-1 small"></i>
                         </a>
                     </div>
 
@@ -148,200 +69,694 @@
             </div>
         </nav>
 
+        <main class="flex-grow-1">
 
+            <!-- ABOUT HERO SECTION -->
+            <section id="about" class="bg-white py-5">
+                <div class="container py-lg-3">
+                    <div class="row align-items-center g-5">
 
+                        <!-- Left Content -->
+                        <div class="col-12 col-lg-6">
+                            <span
+                                class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-3">
+                                About Netleap
+                            </span>
 
-        <!-- ABOUT SECTION -->
-        <section id="about" class="container py-5">
+                            <h1 class="display-5 fw-bold mb-3">
+                                Innovating the<br>
+                                <span class="text-danger">Digital Future</span>
+                            </h1>
 
-            <div class="row align-items-center g-4">
+                            <p class="text-secondary fs-6 mb-4">
+                                At NetLeap, we are committed to delivering top-notch web solutions, software
+                                development,
+                                and digital transformation services. With a focus on creativity, technology, and
+                                innovation, we empower businesses and learners to leap ahead in the competitive digital
+                                landscape.
+                            </p>
 
-                <!-- Left Content -->
-                <div class="col-12 col-lg-6">
-                    <br>
+                            <ul class="list-group rounded-4 shadow-sm mb-4">
+                                <li class="list-group-item fw-semibold py-3">
+                                    <i class="fa-solid fa-circle text-danger me-2 small"></i>Scalable Cloud Solutions
+                                </li>
+                                <li class="list-group-item fw-semibold py-3">
+                                    <i class="fa-solid fa-circle text-primary me-2 small"></i>Cutting-edge Web
+                                    Development
+                                </li>
+                                <li class="list-group-item fw-semibold py-3">
+                                    <i class="fa-solid fa-circle text-info me-2 small"></i>AI & Automation Integration
+                                </li>
+                            </ul>
 
-                    <span class="badge bg-warning text-dark mb-3">
-                        ABOUT NETLEAP
-                    </span>
-                    <br>
+                            <a href="Courses.html" class="btn btn-danger fw-semibold px-4">
+                                Explore Courses <i class="fa-solid fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
 
-                    <h1 class="fw-bold text-white mb-3">
-                        Innovating the<br>
-                        <span style="color:#ff7040;">Digital Future</span>
-                    </h1>
+                        <!-- Right Content: Mission & Vision -->
+                        <div class="col-12 col-lg-6">
+                            <div class="row g-4">
 
-                    <!-- <p class="text-secondary fs-5">
-                        Netleap IT Training & Solutions is focused on helping
-                        students develop practical IT skills and build confidence
-                        for their professional careers.
-                    </p> -->
+                                <div class="col-12">
+                                    <div class="card border rounded-4 shadow-sm card-hover">
+                                        <div class="card-body p-4">
+                                            <div class="d-flex align-items-center gap-3 mb-3">
+                                                <div class="d-inline-flex align-items-center justify-content-center rounded-3 bg-danger-subtle text-danger border border-danger-subtle flex-shrink-0"
+                                                    style="width:52px;height:52px;">
+                                                    <i class="fa-solid fa-bullseye fs-4"></i>
+                                                </div>
+                                                <div>
+                                                    <h4 class="fw-bold mb-0">Our Mission</h4>
+                                                    <small class="text-danger fw-semibold">What We Aim to
+                                                        Achieve</small>
+                                                </div>
+                                            </div>
+                                            <ul class="list-unstyled text-secondary mb-0 d-flex flex-column gap-2">
+                                                <li>
+                                                    <i class="fa-solid fa-bullseye text-danger me-2"></i>
+                                                    <strong class="text-dark">Customer-Centric Approach:</strong> We
+                                                    envision becoming a recognized leader in our industry worldwide.
+                                                </li>
+                                                <li>
+                                                    <i class="fa-solid fa-lightbulb text-warning me-2"></i>
+                                                    <strong class="text-dark">Innovation First:</strong> Our mission is
+                                                    to grow responsibly and create a positive environmental impact.
+                                                </li>
+                                                <li>
+                                                    <i class="fa-solid fa-user-circle text-primary me-2"></i>
+                                                    <strong class="text-dark">Long-Term Partnerships:</strong> We aim to
+                                                    foster a work culture where everyone thrives and contributes.
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
 
-                    <p class="text-secondary">
-                        At NetLeap, we are committed to delivering top-notch web solutions, software development, and
-                        digital transformation services. With a focus on creativity, technology, and innovation, we
-                        empower businesses to leap ahead in the competitive digital landscape.
-                    </p>
-                    <br>
-                    <br>
-                    <div class="about-card p-4 mt-3 mb-3" style="background:#151515; border:1px solid #444;">
-                        <p class="mt-3">🟠 Scalable Cloud Solutions</p>
-                        <p>🔵 Cutting-edge Web Development</p>
-                        <p>🟣 AI & Automation Integration</p>
-                        <!-- <p>⚪ Scalable Cloud Solutions</p> -->
+                                <div class="col-12">
+                                    <div class="card border rounded-4 shadow-sm card-hover">
+                                        <div class="card-body p-4">
+                                            <div class="d-flex align-items-center gap-3 mb-3">
+                                                <div class="d-inline-flex align-items-center justify-content-center rounded-3 bg-danger-subtle text-danger border border-danger-subtle flex-shrink-0"
+                                                    style="width:52px;height:52px;">
+                                                    <i class="fa-solid fa-eye fs-4"></i>
+                                                </div>
+                                                <div>
+                                                    <h4 class="fw-bold mb-0">Our Vision</h4>
+                                                    <small class="text-danger fw-semibold">Where We Are Headed</small>
+                                                </div>
+                                            </div>
+                                            <ul class="list-unstyled text-secondary mb-0 d-flex flex-column gap-2">
+                                                <li>
+                                                    <i class="fa-solid fa-globe text-primary me-2"></i>
+                                                    <strong class="text-dark">Global Reach:</strong> We envision
+                                                    becoming
+                                                    a recognized leader in our industry worldwide.
+                                                </li>
+                                                <li>
+                                                    <i class="fa-solid fa-leaf text-success me-2"></i>
+                                                    <strong class="text-dark">Sustainable Growth:</strong> Our mission
+                                                    is
+                                                    to grow responsibly and create a positive environmental impact.
+                                                </li>
+                                                <li>
+                                                    <i class="fa-solid fa-users text-info me-2"></i>
+                                                    <strong class="text-dark">Empowered Teams:</strong> We aim to foster
+                                                    a work culture where everyone thrives and contributes.
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- WHY CHOOSE US -->
+            <section class="bg-light border-top border-bottom py-5">
+                <div class="container py-3">
+                    <div class="text-center mb-5">
+                        <span
+                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-2">
+                            Why Netleap
+                        </span>
+                        <h2 class="fw-bold display-6 mt-2">
+                            Why Choose <span class="text-danger">Netleap?</span>
+                        </h2>
+                        <p class="text-secondary mb-0">
+                            Learn, practice and grow with the right guidance.
+                        </p>
                     </div>
 
-                    <a href="courses.html" class="btn btn-warning text-dark fw-semibold mt-2">
-                        Explore Courses <i class="fa-solid fa-arrow-right ms-2"></i>
-                    </a>
-
-                </div>
-
-                <!-- Right Content -->
-                <div class="col-12 col-lg-6">
-
-                    <div class="p-4 rounded-4" style="background:#151515; border:1px solid #444;">
-
-                        <div class="row g-3">
-
-                            <div class="col-12">
-                                <div class="about-card p-4">
-                                    <!-- <h4 class="text-white fw-bold">Our Mission</h4> -->
-                                    <h4 class="fw-bold text-white mb-3">
-                                        <i class="fa-solid fa-bullseye fs-2 mb-3 about-icon"></i> Our Mission<br>
-                                        <span style="color:#ff7040;">What We Aim to Achieve</span>
-                                    </h4>
+                    <div class="row g-4">
+                        <div class="col-12 col-md-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-4 bg-danger-subtle text-danger border border-danger-subtle mb-3"
+                                        style="width:64px;height:64px;">
+                                        <i class="fa-solid fa-laptop-code fs-3"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Practical Training</h5>
                                     <p class="text-secondary mb-0">
-                                        <i style="color:#ec4010;" class="fa-solid fa-bullseye"></i> <b>Customer-Centric Approach:</b> We envision
-                                        becoming a recognized leader in our industry worldwide.<br>
-                                        <i style="color:#e7f73c;" class="fa-solid fa-lightbulb"></i> <b>Innovation First:</b>Our
-                                        mission is to grow responsibly and create a positive environmental impact.<br>
-                                        <i style="color:#4366f0;" class="fas fa-user-circle"></i> <b>Long-Term Partnerships:</b> We aim to
-                                        foster a work culture where everyone thrives and contributes.
+                                        Focus on practical learning and hands-on experience.
                                     </p>
                                 </div>
                             </div>
+                        </div>
 
-                            <div class="col-12">
-                                <div class="about-card p-4">
-                                    <!-- <h4 class="text-white fw-bold">Our Vision</h4> -->
-                                    <h4 class="fw-bold text-white mb-3">
-                                         <i class="fa-solid fa-eye fs-2 mb-3 about-icon"></i> Our Vision<br>
-                                        <span style="color:#ff7040;">Where We Are Headed</span>
-                                    </h4>
+                        <div class="col-12 col-md-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-4 bg-danger-subtle text-danger border border-danger-subtle mb-3"
+                                        style="width:64px;height:64px;">
+                                        <i class="fa-solid fa-chalkboard-user fs-3"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Expert Guidance</h5>
                                     <p class="text-secondary mb-0">
-                                        <i style="color:#2d2df6;" class="fa-solid fa-globe"></i> <b>Global Reach:</b> We
-                                        envision
-                                        becoming a recognized leader in our industry worldwide.<br>
-                                        <i style="color:#1af825;" class="fa-solid fa-leaf"></i> <b>Sustainable
-                                            Growth:</b>Our
-                                        mission is to grow responsibly and create a positive environmental impact.<br>
-                                        <i style="color:#4366f0;" class="fa-solid fa-users"></i> <b>Empowered Teams:</b>
-                                        We aim to
-                                        foster a work culture where everyone thrives and contributes.
+                                        Get guidance throughout your learning journey.
                                     </p>
                                 </div>
                             </div>
-
                         </div>
-                    </div>
 
-                </div>
-            </div>
-
-            <!-- Why Choose Us -->
-            <div class="text-center mt-5 pt-4">
-
-                <h2 class="text-white fw-bold">
-                    Why Choose <span style="color:#ff7040;">Netleap?</span>
-                </h2>
-
-                <p class="text-secondary">
-                    Learn, practice and grow with the right guidance.
-                </p>
-
-            </div>
-
-            <div class="row g-3 mt-3">
-
-                <div class="col-12 col-md-4">
-                    <div class="about-card p-4 text-center h-100">
-                        <i class="fa-solid fa-laptop-code fs-1 mb-3 about-icon"></i>
-                        <h5 class="text-white fw-bold">Practical Training</h5>
-                        <p class="text-secondary mb-0">
-                            Focus on practical learning and hands-on experience.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="col-12 col-md-4">
-                    <div class="about-card p-4 text-center h-100">
-                        <i class="fa-solid fa-chalkboard-user fs-1 mb-3 about-icon"></i>
-                        <h5 class="text-white fw-bold">Expert Guidance</h5>
-                        <p class="text-secondary mb-0">
-                            Get guidance throughout your learning journey.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="col-12 col-md-4">
-                    <div class="about-card p-4 text-center h-100">
-                        <i class="fa-solid fa-code fs-1 mb-3 about-icon"></i>
-                        <h5 class="text-white fw-bold">Live Projects</h5>
-                        <p class="text-secondary mb-0">
-                            Improve your skills through project-based learning.
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Our Branches Section -->
-        <div class="container py-5">
-
-            <div class="text-center mb-5">
-                <span style="background-color: #ff7040; color: black;" class="badge border border-warning p-2">About
-                    Netleap</span>
-                <!-- <h1 class="fw-bold mt-3">About<span style="color: #ff7040;"> Netleap</span></h1> -->
-                <h1 class="fw-bold mt-3">Innovating the<span style="color: #ff7040;"> Digital Future</span></h1>
-                <p class="text-white">At NetLeap, we are committed to delivering top-notch web solutions, software
-                    development, and digital transformation services. With a focus on creativity, technology, and
-                    innovation, we empower businesses to leap ahead in the competitive digital landscape.</p>
-            </div>
-
-            <div class="row g-4">
-
-                <!-- 1 -->
-
-                <div class="row g-4 m-4">
-                    <div class="col-md-6 col-lg-6">
-                        <div class="p-4">
-                            <!-- <h3 style="color: #ff7040;"><b>Chatrapati Sambhaji Nagar Branch</b></h3> -->
-                            <img class="about-card p-4 mt-3 mb-3" style="background:#151515; border:1px solid #444;"
-                                height="400" src="./assets/Network.jpg" alt="">
-                        </div>
-                    </div>
-
-                    <!-- 2 -->
-                    <div class="col-md-6 col-lg-6">
-                        <div class="p-4">
-                            <h3 style="color: #ff7040;"><b>Sangamner Branch</b></h3>
-                            <p class="text-white">Niraja Vikas Vardhini,
-                                In front of Petit College,
-                                Savitribai Phule Chowk,
-                                Sangamner, Maharashtra 422605
-                                9156194812</p>
+                        <div class="col-12 col-md-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-4 bg-danger-subtle text-danger border border-danger-subtle mb-3"
+                                        style="width:64px;height:64px;">
+                                        <i class="fa-solid fa-code fs-3"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Live Projects</h5>
+                                    <p class="text-secondary mb-0">
+                                        Improve your skills through project-based learning.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
+            </section>
 
+            <!-- OUR BRANCH SECTION -->
+            <section class="bg-white py-5">
+                <div class="container py-3">
+                    <div class="text-center mb-5">
+                        <span
+                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-2">
+                            Our Presence
+                        </span>
+                        <h2 class="fw-bold display-6 mt-2">
+                            Building IT <span class="text-danger">Infrastructure & Careers</span>
+                        </h2>
+                        <p class="text-secondary mx-auto mb-0" style="max-width: 680px;">
+                            At NetLeap, we are committed to delivering top-notch web solutions, software development,
+                            and digital transformation services. Visit our branch to experience hands-on training.
+                        </p>
+                    </div>
+
+                    <div class="card border rounded-4 shadow-sm p-4 p-lg-5">
+                        <div class="row align-items-center g-4 g-lg-5">
+                            <div class="col-12 col-md-6 text-center">
+                                <img src="./assets/Network.jpg" alt="Netleap IT Infrastructure & Networking"
+                                    class="img-fluid rounded-3" style="max-height: 360px; mix-blend-mode: multiply;">
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <span
+                                    class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-3">
+                                    Branch Location
+                                </span>
+                                <h3 class="fw-bold mb-3">Sangamner Branch</h3>
+                                <p class="text-secondary lh-lg mb-3">
+                                    <i class="fa-solid fa-location-dot text-danger me-2"></i>
+                                    Niraja Vikas Vardhini,<br>
+                                    In front of Petit College,<br>
+                                    Savitribai Phule Chowk,<br>
+                                    Sangamner, Maharashtra 422605
+                                </p>
+                                <p class="fw-semibold mb-4">
+                                    <i class="fa-solid fa-phone text-danger me-2"></i>
+                                    9156194812
+                                </p>
+                                <a href="contact.html" class="btn btn-danger fw-semibold px-4">
+                                    Contact This Branch <i class="fa-solid fa-arrow-right ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OUR TEAM / EXPERT FACULTY MEMBERS SECTION -->
+            <section class="bg-light border-top py-5" id="team">
+                <div class="container py-3">
+
+                    <div class="text-center mb-5">
+                        <span
+                            class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-2">
+                            Our Team
+                        </span>
+                        <h2 class="fw-bold display-6 mt-2">
+                            Expert <span class="text-danger">Faculty Members</span>
+                        </h2>
+                        <p class="text-secondary mx-auto mb-0" style="max-width: 620px;">
+                            Learn directly from experienced mentors and industry professionals dedicated to guiding your
+                            IT career.
+                        </p>
+                    </div>
+
+                    <div class="row g-4">
+
+                        <!-- Member 1: Founder & Director (real photo & name from site) -->
+                        <div class="col-sm-6">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="p-1 rounded-circle border border-2 border-danger mb-3">
+                                        <img src="./assets/founder.webp" alt="Mrs. Mrunal Dahale"
+                                            class="rounded-circle object-fit-cover" width="96" height="96">
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Mrs. Mrunal Dahale</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                        Founder &amp; Director
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Leading IT Infrastructure, Red Hat Linux, Cloud &amp; corporate training
+                                        programs.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Member 2: Full Stack & Web Trainer -->
+                        <div class="col-sm-6">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle mb-3"
+                                        style="width:104px;height:104px;">
+                                        <img src="./assets/snehal_mam.png" alt="Mrs. Snehal A. Kulthe"
+                                            class="rounded-circle object-fit-cover" width="96" height="96">
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Mrs. Snehal A. Kulthe</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                        Branch Manager &amp; HR
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Specializing in HTML, CSS, Bootstrap, JavaScript, React &amp; Node.js live
+                                        projects.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <br>
+
+                    <div class="row g-4">
+
+                        <!-- Faculty 1: Web & Full Stack Trainer -->
+                        <div class="col-sm-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle mb-3"
+                                        style="width:104px;height:104px;">
+                                        <img src="./assets/Ankita.webp" alt="Mrs. Mrunal Dahale"
+                                            class="rounded-circle object-fit-cover" width="96" height="96">
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Miss. Ankita Pawar</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                        Relationship Manager
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Guiding learners in HTML, CSS, Bootstrap, JavaScript, React &amp; Node.js.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Faculty 2: Software Faculty -->
+                        <div class="col-sm-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle mb-3"
+                                        style="width:104px;height:104px;">
+                                        <img src="./assets/Dyanda.webp" alt="Software Faculty"
+                                            class="rounded-circle object-fit-cover" width="96" height="96">
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Miss. Dnyanda Nagare</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                        Software Faculty
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Guiding learners in AWS, Azure, Cisco Networking, Red Hat Linux &amp; Security.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Faculty 3: Python & Data Science Trainer -->
+                        <div class="col-sm-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle mb-3"
+                                        style="width:104px;height:104px;">
+                                        <img src="./assets/Chaitany.webp" alt="DS/DA/AI/ML Faculty"
+                                            class="rounded-circle object-fit-cover" width="96" height="96"> 
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Mr. Chaitany Dahale</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                        DS/DA/AI/ML Faculty
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Guiding learners in Python, Django, SQL, Power BI, Machine Learning &amp; AI.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Faculty 4: Web Developer -->
+                        <div class="col-sm-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle mb-3"
+                                        style="width:104px;height:104px;">
+                                        <img src="./assets/Rahul.webp" alt="Web Developer"
+                                            class="rounded-circle object-fit-cover" width="96" height="96">
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Mr. Rahul Ekadi</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                        Web Developer
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Expert in Core &amp; Advanced Java, Ethical Hacking &amp; Network Security labs.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Faculty 5: Java Developer -->
+                        <div class="col-sm-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle mb-3"
+                                        style="width:104px;height:104px;">
+                                        <img src="./assets/Priyanka.webp" alt="Java Developer"
+                                            class="rounded-circle object-fit-cover" width="96" height="96">
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Miss. Priyanka Baste</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                        Java Developer
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Expert in Core &amp; Advanced Java, Ethical Hacking &amp; Network Security labs.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Faculty 6: Jr.Web Developer -->
+                        <div class="col-sm-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle mb-3"
+                                        style="width:104px;height:104px;">
+                                        <img src="./assets/dnyaneshwar.webp" alt="Jr.Web Developer"
+                                            class="rounded-circle object-fit-cover" width="96" height="96">
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Mr.Dnyaneshwar Tidme</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                        Jr.Web Developer
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Expert in Core &amp; Advanced Java, Ethical Hacking &amp; Network Security labs.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Faculty 7: Python Developer -->
+                        <div class="col-sm-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle mb-3"
+                                        style="width:104px;height:104px;">
+                                        <img src="./assets/atharva.webp" alt="Python Developer"
+                                            class="rounded-circle object-fit-cover" width="96" height="96">
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Mr.Atharva Waikar</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                        Python Developer
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Expert in Core &amp; Advanced Python, Ethical Hacking &amp; Network Security labs.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Faculty 8: SoC Engineer -->
+                        <div class="col-sm-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle mb-3"
+                                        style="width:104px;height:104px;">
+                                        <img src="./assets/gaurav.webp" alt="SoC Engineer"
+                                            class="rounded-circle object-fit-cover" width="96" height="96">
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Mr.Gaurav Ghandat</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                       SoC Engineer
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Expert in Core &amp; Advanced Java, Ethical Hacking &amp; Network Security labs.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Faculty 9: Cloud Engineer -->
+                        <div class="col-sm-4">
+                            <div class="card border rounded-4 shadow-sm card-hover text-center h-100">
+                                <div class="card-body p-4 d-flex flex-column align-items-center">
+                                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger border border-2 border-danger-subtle mb-3"
+                                        style="width:104px;height:104px;">
+                                        <img src="./assets/satish.webp" alt="Cloud Engineer"
+                                            class="rounded-circle object-fit-cover" width="96" height="96">
+                                    </div>
+                                    <h5 class="fw-bold mb-1">Mr.Satish Pawar</h5>
+                                    <span
+                                        class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle mb-3">
+                                        Cloud Engineer
+                                    </span>
+                                    <p class="text-secondary small mb-4">
+                                        Expert in Core &amp; Advanced Cloud Technologies, Ethical Hacking &amp; Network Security labs.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-auto">
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="btn btn-outline-secondary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center"
+                                            style="width:34px;height:34px;" aria-label="Email">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="bg-light border-top pt-5 pb-3 mt-auto">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-4">
+                        <a href="netleap.html" class="d-inline-flex align-items-center mb-3 text-decoration-none">
+                            <img src="./assets/logo.png" alt="Netleap Logo" class="brand-logo">
+                        </a>
+                        <p class="text-secondary small mb-0" style="max-width: 320px;">
+                            Empowering aspiring IT professionals with practical training, real-world projects, and
+                            industry-recognized certifications.
+                        </p>
+                    </div>
+                    <div class="col-6 col-lg-2">
+                        <h6 class="fw-bold mb-3">Quick Links</h6>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small">
+                            <li><a class="text-secondary text-decoration-none" href="netleap.html">Home</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="about.html">About</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="Courses.html">Courses</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="internship.html">Internship</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-2">
+                        <h6 class="fw-bold mb-3">Explore</h6>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small">
+                            <li><a class="text-secondary text-decoration-none" href="gallery.html">Gallery</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="career.html">Career</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="events.html">Events</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <h6 class="fw-bold mb-3">Get In Touch</h6>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small text-secondary">
+                            <li><i class="fa-solid fa-phone text-danger me-2"></i>8766939070</li>
+                            <li><i class="fa-solid fa-envelope text-danger me-2"></i>nitssambhajinagar@gmail.com</li>
+                            <li><i class="fa-solid fa-location-dot text-danger me-2"></i>Chhatrapati Sambhaji Nagar &
+                                Sangamner, Maharashtra</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="border-top mt-4 pt-3 d-flex flex-column flex-sm-row align-items-center justify-content-between gap-2 text-secondary small">
+                    <span>© 2026 Netleap IT Training &amp; Solutions. All rights reserved.</span>
+                    <a href="admin.html" class="text-secondary text-decoration-none fw-medium"><i class="fa-solid fa-gauge-high text-danger me-1"></i>Admin Panel</a>
+                </div>
             </div>
+        </footer>
 
+    </div>
 
-            <!-- BOOTSTRAP JS -->
-            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./chatbot.js"></script>
 </body>
 
 </html>

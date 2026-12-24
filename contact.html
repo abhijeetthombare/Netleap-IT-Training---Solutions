@@ -4,99 +4,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NetLeap</title>
+    <title>Contact - Netleap IT Training & Solutions</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <style>
-        body {
-            background: #080808;
-            color: white;
-        }
-
-        .main {
-            background: radial-gradient(at bottom left, #ff5100, transparent 50%), #090909;
-            border: 4px solid #ff7040;
-            border-radius: 18px;
-            min-height: 95vh;
-            margin: 10px;
-        }
-
-        .navbar {
-            position: sticky;
-            top: 14px;
-            z-index: 1030;
-            background: #090909;
-            min-height: 85px;
-            border-radius: 12px;
-        }
-
-        .navbar-brand {
-            color: white !important;
-        }
-
-        .nav-link {
-            color: white !important;
-            transition: 0.3s;
-        }
-
-        .nav-link:hover,
-        .nav-link.active {
-            color: #ff7040 !important;
-        }
-
-        .navbar-toggler {
-            border-color: #ff7040;
-        }
-
-        .orange {
-            color: #ff7040;
-        }
-    </style>
+    <link rel="stylesheet" href="./style.css">
 </head>
 
-<body>
+<body class="bg-white text-dark">
 
-    <div class="main">
+    <div class="d-flex flex-column min-vh-100">
 
-        <nav class="navbar navbar-expand-lg navbar-dark p-3 p-lg-4">
-            <div class="container-fluid">
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-light sticky-top py-2 px-2 px-lg-0">
+            <div class="container navbar-glass border border-top-0 border-bottom rounded-4 shadow-sm py-2 px-3 px-lg-4" style="border-top: 3px solid #1E3B2F !important;">
 
-                <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="netleap.html">
-                    <img src="./assets/logo.png" width="80" height="35" class="img-fluid rounded" alt="NetLeap">
-                    <span class="fs-6">Netleap IT Training & Solutions</span>
+                <a class="navbar-brand d-flex align-items-center gap-2 text-dark me-lg-3" href="netleap.html">
+                    <img src="./assets/logo.png" alt="Netleap Logo" class="brand-logo">
+                    <span class="d-flex flex-column lh-1">
+                        <span class="fw-bold fs-6 text-dark">Netleap<span class="text-danger">.</span></span>
+                        <small class="text-secondary fw-medium" style="font-size: 0.65rem; letter-spacing: 0.03em;">IT Training &amp; Solutions</small>
+                    </span>
                 </a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <button class="navbar-toggler border-0 shadow-none bg-light rounded-3 p-2" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
                 <div class="collapse navbar-collapse" id="menu">
 
-                    <ul class="navbar-nav mx-auto text-center">
-
-                        <li class="nav-item"><a class="nav-link" href="netleap.html">Home</a></li>
-
-                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-
-                        <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
-
-                        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-
-                        <li class="nav-item"><a class="nav-link" href="career.html">Career</a></li>
-
-                        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
-
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-
-                        <li class="nav-item"><a class="nav-link" href="internship.html">Internship</a></li>
-
+                    <ul class="navbar-nav mx-auto text-center gap-1 my-3 my-lg-0 p-2 p-lg-1 bg-light border rounded-4 nav-pill-bar">
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill" href="netleap.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill" href="Courses.html">Courses</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill" href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill" href="career.html">Career</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill" href="events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link fw-semibold px-2 px-xl-3 py-1 rounded-pill bg-danger text-white shadow-sm active" aria-current="page" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium text-dark px-2 px-xl-3 py-1 rounded-pill" href="internship.html">Internship</a></li>
                     </ul>
 
-                    <div class="text-center mt-3 mt-lg-0">
-                        <a href="contact.html" class="btn btn-warning fw-bold">
-                            <span style="color:#080808;">Get Started Free</span>
+                    <div class="text-center mt-2 mt-lg-0 ms-lg-3">
+                        <a href="contact.html" class="btn btn-danger rounded-pill fw-semibold px-4 py-2 shadow-sm text-nowrap">
+                            Get Started <i class="fa-solid fa-arrow-right ms-1 small"></i>
                         </a>
                     </div>
 
@@ -104,142 +55,335 @@
             </div>
         </nav>
 
-        <!-- PAGE CONTENT HERE -->
+        <main class="flex-grow-1">
 
-        <section class="container py-5">
-
-            <div class="text-center mb-5">
-                <span style="background-color: #ff7040; color: white;" class="badge border border-warning p-2">CONTACT US</span>
-                <h1 class="fw-bold mt-3">Get In <span style="color: #ff7040;">Touch</span></h1>
-                <p class="text-secondary">Looking to upgrade your skills or find the right IT solutions for your
-                    business? Our team is here to guide you every step of the way. Reach out through the form below, and
-                    we will connect with you to discuss training programs, live projects, or customized IT services
-                    designed to meet your needs.</p>
-            </div>
-
-            <div class="row g-4">
-
-                <div class="col-lg-5">
-                    <div style="border-radius: 12px;" class="card bg-dark border-secondary text-white p-4 h-100">
-
-                        <h4 style="color: #ff7040;" class="fw-bold mb-4">Contact Information</h4>
-
-                        <p><i class="fa-solid fa-location-dot orange me-3"></i>Shop No.111, first floor, 'BIZ SQUARE'
-                            Near Kamalnayan Bajaj Hospital, Gut No.58, Beed Bypass Road, Chhatrapati Sambhaji Nagar,
-                            Maharashtra 431010</p>
-
-                        <p><i class="fa-solid fa-phone orange me-3"></i>8766939070</p>
-
-                        <p><i class="fa-solid fa-envelope orange me-3"></i>nitssambhajinagar@gmail.com</p>
-
-                        <p><i class="fa-solid fa-globe orange me-3"></i>https://netleapsolutions.com</p>
-
-                    </div>
-                </div>
-
-                <div class="col-lg-7">
-                    <div style="border-radius: 12px;" class="card bg-dark border-secondary p-4">
-
-                        <form action="#" method="post">
-
-                            <input type="text" class="form-control mb-3" placeholder="Your Name" required>
-
-                            <input type="email" class="form-control mb-3" placeholder="Your Email" required>
-
-                            <input type="tel" class="form-control mb-3" placeholder="Mobile Number">
-
-                            <select class="form-select mb-3">
-                                <option selected>Select Course</option>
-                                <option>Full Stack Development</option>
-                                <option>Python Development</option>
-                                <option>Java Development</option>
-                                <option>Cloud Computing</option>
-                            </select>
-
-                            <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
-
-                            <button type="submit" class="btn btn-warning fw-bold w-100">
-                                Send Message
-                            </button>
-
-                        </form>
-
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Google Map Section -->
-        <section class="py-5 text-white">
-            <div class="container  jumbotron p-5 rounded-4" style="background:#151515; border:1px solid #444;">
-
-                <div class="text-center mb-4">
-                    <span style="background-color: #ff7040; color: white;" class="badge border border-warning p-2">
-                        OUR LOCATION
+            <!-- PAGE HERO -->
+            <section class="bg-white border-bottom py-5 text-center">
+                <div class="container">
+                    <span class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-3">
+                        Contact Us
                     </span>
-
-                    <h2 class="fw-bold mt-3">
-                        Find <span style="color: #ff7040;">NetLeap</span> Here
-                    </h2>
-
-                    <p class="text-secondary">
-                        Visit us and take the next step towards your career.
+                    <h1 class="display-5 fw-bold mb-3">
+                        Get In <span class="text-danger">Touch</span>
+                    </h1>
+                    <p class="text-secondary fs-6 mx-auto mb-0" style="max-width: 720px;">
+                        Looking to upgrade your skills or find the right IT solutions for your business? Our team is
+                        here to guide you every step of the way. Reach out through the form below, and we will connect
+                        with you to discuss training programs, live projects, or customized IT services designed to meet
+                        your needs.
                     </p>
                 </div>
+            </section>
 
-                <div class="p-2 border border-warning rounded-4 shadow">
-                    <iframe
-                        src="https://maps.google.com/maps?q=NetLeap%20IT%20Training%20And%20Solutions%2C%20Chh.%20Sambhaji%20Nagar%2C%20Maharashtra&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                        width="100%" height="450" class="rounded-3" style="border:0;" allowfullscreen loading="lazy">
-                    </iframe>
+            <!-- CONTACT FORM & INFO -->
+            <section class="bg-light py-5">
+                <div class="container py-2">
+                    <div class="row g-4">
+
+                        <div class="col-12 col-lg-5">
+                            <div class="card border rounded-4 shadow-sm h-100">
+                                <div class="card-body p-4 p-lg-5">
+                                    <h4 class="fw-bold mb-4 text-danger">Contact Information</h4>
+
+                                    <div class="d-flex align-items-start gap-3 mb-4">
+                                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 bg-danger-subtle text-danger border border-danger-subtle flex-shrink-0"
+                                            style="width:48px;height:48px;">
+                                            <i class="fa-solid fa-location-dot fs-5"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-bold mb-1">Address</h6>
+                                            <p class="text-secondary small mb-0">
+                                                Shop No.111, first floor, 'BIZ SQUARE', Near Kamalnayan Bajaj Hospital,
+                                                Gut No.58, Beed Bypass Road, Chhatrapati Sambhaji Nagar, Maharashtra 431010
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex align-items-start gap-3 mb-4">
+                                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 bg-danger-subtle text-danger border border-danger-subtle flex-shrink-0"
+                                            style="width:48px;height:48px;">
+                                            <i class="fa-solid fa-phone fs-5"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-bold mb-1">Phone</h6>
+                                            <p class="text-secondary small mb-0">8766939070</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex align-items-start gap-3 mb-4">
+                                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 bg-danger-subtle text-danger border border-danger-subtle flex-shrink-0"
+                                            style="width:48px;height:48px;">
+                                            <i class="fa-solid fa-envelope fs-5"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-bold mb-1">Email</h6>
+                                            <p class="text-secondary small mb-0">nitssambhajinagar@gmail.com</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 bg-danger-subtle text-danger border border-danger-subtle flex-shrink-0"
+                                            style="width:48px;height:48px;">
+                                            <i class="fa-solid fa-globe fs-5"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="fw-bold mb-1">Website</h6>
+                                            <a href="https://netleapsolutions.com" target="_blank" rel="noopener"
+                                                class="small text-danger fw-medium text-decoration-none">
+                                                https://netleapsolutions.com
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-lg-7">
+                            <div class="card border rounded-4 shadow-sm h-100">
+                                <div class="card-body p-4 p-lg-5">
+                                    <h4 class="fw-bold mb-4">Send Us a Message</h4>
+
+                                    <div id="contactSuccess" class="alert alert-success d-none mb-3" role="alert">
+                                        <i class="fa-solid fa-circle-check me-2"></i>
+                                        Thank you! Your inquiry has been sent to our admin dashboard. We will contact you soon.
+                                    </div>
+
+                                    <form id="contactForm" action="#" method="post">
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label fw-semibold small" for="contactName">Your Name</label>
+                                                <input id="contactName" type="text" class="form-control"
+                                                    placeholder="Enter your name" required>
+                                            </div>
+
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label fw-semibold small" for="contactEmail">Your Email</label>
+                                                <input id="contactEmail" type="email" class="form-control"
+                                                    placeholder="you@example.com" required>
+                                            </div>
+
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label fw-semibold small" for="contactPhone">Mobile Number</label>
+                                                <input id="contactPhone" type="tel" class="form-control"
+                                                    placeholder="Enter mobile number">
+                                            </div>
+
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label fw-semibold small" for="contactCourse">Select Course</label>
+                                                <select id="contactCourse" class="form-select">
+                                                    <option selected>Select Course</option>
+                                                    <option>Full Stack Development</option>
+                                                    <option>Python Development</option>
+                                                    <option>Java Development</option>
+                                                    <option>Cloud Computing</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="col-12">
+                                                <label class="form-label fw-semibold small" for="contactMessage">Your Message</label>
+                                                <textarea id="contactMessage" class="form-control" rows="4"
+                                                    placeholder="Tell us about your learning goals..."></textarea>
+                                            </div>
+
+                                            <div class="col-12">
+                                                <button type="submit" class="btn btn-danger fw-semibold w-100 py-2">
+                                                    Send Message <i class="fa-solid fa-paper-plane ms-2"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
+            </section>
 
-            </div>
-        </section>
+            <!-- GOOGLE MAP SECTION -->
+            <section class="bg-white py-5">
+                <div class="container py-2">
+                    <div class="card border rounded-4 shadow-sm p-4 p-lg-5">
+                        <div class="text-center mb-4">
+                            <span class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-2">
+                                Our Location
+                            </span>
+                            <h2 class="fw-bold display-6 mt-2">
+                                Find <span class="text-danger">NetLeap</span> Here
+                            </h2>
+                            <p class="text-secondary mb-0">
+                                Visit us and take the next step towards your career.
+                            </p>
+                        </div>
 
-        <!-- Our Branches Section -->
-        <div class="container py-5">
-
-            <div class="text-center mb-5">
-                <span style="background-color: #ff7040; color: white;" class="badge border border-warning p-2">OUR BRANCHES</span>
-                <h1 class="fw-bold mt-3">Visit Our <span style="color: #ff7040;">Branches</span></h1>
-                <p class="text-white">We're expanding to empower more learners! Visit any of our Netleap branches
-                    and experience hands-on, industry-ready IT training with expert mentors.</p>
-            </div>
-
-            <div class="row g-4">
-
-                <!-- 1 -->
-                <div class="row g-4 m-4">
-                    <div class="col-md-6 col-lg-6">
-                        <div style="border-radius: 12px;" class="card bg-dark text-white border-secondary p-4 h-100">
-                            <h3 style="color: #ff7040;"><b>Chatrapati Sambhaji Nagar Branch</b></h3>
-                            <p class="text-white">Shop No.111, first floor, 'BIZ SQUARE'
-                                Near Kamalnayan Bajaj Hospital,
-                                Gut No.58, Beed Bypass Road,
-                                Chhatrapati Sambhaji Nagar, Maharashtra 431010
-                                8766939070</p>
+                        <div class="p-2 bg-white border rounded-4 shadow-sm">
+                            <iframe
+                                src="https://maps.google.com/maps?q=NetLeap%20IT%20Training%20And%20Solutions%2C%20Chh.%20Sambhaji%20Nagar%2C%20Maharashtra&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                class="rounded-3 d-block border-0 map-iframe" allowfullscreen
+                                loading="lazy" title="NetLeap Location Map">
+                            </iframe>
                         </div>
                     </div>
+                </div>
+            </section>
 
-                    <!-- 2 -->
-                    <div class="col-md-6 col-lg-6">
-                        <div style="border-radius: 12px;" class="card bg-dark text-white border-secondary p-4 h-100">
-                            <h3 style="color: #ff7040;"><b>Sangamner Branch</b></h3>
-                            <p class="text-white">Niraja Vikas Vardhini,
-                                In front of Petit College,
-                                Savitribai Phule Chowk,
-                                Sangamner, Maharashtra 422605
-                                9156194812</p>
+            <!-- OUR BRANCHES SECTION -->
+            <section class="bg-light border-top py-5">
+                <div class="container py-2">
+                    <div class="text-center mb-5">
+                        <span class="badge rounded-pill bg-danger-subtle text-danger border border-danger-subtle text-uppercase px-3 py-2 mb-2">
+                            Our Branches
+                        </span>
+                        <h2 class="fw-bold display-6 mt-2">
+                            Visit Our <span class="text-danger">Branches</span>
+                        </h2>
+                        <p class="text-secondary mx-auto mb-0" style="max-width: 660px;">
+                            We're expanding to empower more learners! Visit any of our Netleap branches and experience
+                            hands-on, industry-ready IT training with expert mentors.
+                        </p>
+                    </div>
+
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                            <div class="card border rounded-4 shadow-sm card-hover h-100">
+                                <div class="card-body p-4">
+                                    <div class="d-flex align-items-center gap-3 mb-3">
+                                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 bg-danger-subtle text-danger border border-danger-subtle flex-shrink-0"
+                                            style="width:48px;height:48px;">
+                                            <i class="fa-solid fa-building fs-5"></i>
+                                        </div>
+                                        <h4 class="fw-bold mb-0 text-danger">Chhatrapati Sambhaji Nagar Branch</h4>
+                                    </div>
+                                    <p class="text-secondary mb-2">
+                                        Shop No.111, first floor, 'BIZ SQUARE', Near Kamalnayan Bajaj Hospital, Gut No.58,
+                                        Beed Bypass Road, Chhatrapati Sambhaji Nagar, Maharashtra 431010
+                                    </p>
+                                    <p class="fw-semibold mb-0">
+                                        <i class="fa-solid fa-phone text-danger me-2"></i>8766939070
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <div class="card border rounded-4 shadow-sm card-hover h-100">
+                                <div class="card-body p-4">
+                                    <div class="d-flex align-items-center gap-3 mb-3">
+                                        <div class="d-inline-flex align-items-center justify-content-center rounded-3 bg-danger-subtle text-danger border border-danger-subtle flex-shrink-0"
+                                            style="width:48px;height:48px;">
+                                            <i class="fa-solid fa-building fs-5"></i>
+                                        </div>
+                                        <h4 class="fw-bold mb-0 text-danger">Sangamner Branch</h4>
+                                    </div>
+                                    <p class="text-secondary mb-2">
+                                        Niraja Vikas Vardhini, In front of Petit College, Savitribai Phule Chowk,
+                                        Sangamner, Maharashtra 422605
+                                    </p>
+                                    <p class="fw-semibold mb-0">
+                                        <i class="fa-solid fa-phone text-danger me-2"></i>9156194812
+                                    </p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
+            </section>
 
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="bg-light border-top pt-5 pb-3 mt-auto">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-4">
+                        <a href="netleap.html" class="d-inline-flex align-items-center mb-3 text-decoration-none">
+                            <img src="./assets/logo.png" alt="Netleap Logo" class="brand-logo">
+                        </a>
+                        <p class="text-secondary small mb-0" style="max-width: 320px;">
+                            Empowering aspiring IT professionals with practical training, real-world projects, and
+                            industry-recognized certifications.
+                        </p>
+                    </div>
+                    <div class="col-6 col-lg-2">
+                        <h6 class="fw-bold mb-3">Quick Links</h6>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small">
+                            <li><a class="text-secondary text-decoration-none" href="netleap.html">Home</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="about.html">About</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="Courses.html">Courses</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="internship.html">Internship</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-2">
+                        <h6 class="fw-bold mb-3">Explore</h6>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small">
+                            <li><a class="text-secondary text-decoration-none" href="gallery.html">Gallery</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="career.html">Career</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="events.html">Events</a></li>
+                            <li><a class="text-secondary text-decoration-none" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <h6 class="fw-bold mb-3">Get In Touch</h6>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small text-secondary">
+                            <li><i class="fa-solid fa-phone text-danger me-2"></i>8766939070</li>
+                            <li><i class="fa-solid fa-envelope text-danger me-2"></i>nitssambhajinagar@gmail.com</li>
+                            <li><i class="fa-solid fa-location-dot text-danger me-2"></i>Chhatrapati Sambhaji Nagar & Sangamner, Maharashtra</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="border-top mt-4 pt-3 d-flex flex-column flex-sm-row align-items-center justify-content-between gap-2 text-secondary small">
+                    <span>© 2026 Netleap IT Training &amp; Solutions. All rights reserved.</span>
+                    <a href="admin.html" class="text-secondary text-decoration-none fw-medium"><i class="fa-solid fa-gauge-high text-danger me-1"></i>Admin Panel</a>
+                </div>
             </div>
-        </div>
+        </footer>
 
-            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./admin-store.js"></script>
+    <script>
+        /* Add custom courses from MongoDB API to the dropdown */
+        (async function () {
+            const select = document.getElementById('contactCourse');
+            try {
+                const courses = await NetleapAPI.getCourses();
+                courses.forEach(function (c) {
+                    const opt = document.createElement('option');
+                    opt.value = c.title;
+                    opt.textContent = c.title;
+                    select.appendChild(opt);
+                });
+            } catch (err) {
+                console.log('Courses API offline:', err.message);
+            }
+        })();
+
+        document.getElementById('contactForm').addEventListener('submit', async function (event) {
+            event.preventDefault();
+            const box = document.getElementById('contactSuccess');
+            const courseSelect = document.getElementById('contactCourse');
+            const selectedCourse = courseSelect.value === 'Select Course' ? 'General Inquiry' : courseSelect.value;
+
+            try {
+                await NetleapAPI.addApplication({
+                    type: 'Contact',
+                    name: document.getElementById('contactName').value.trim(),
+                    email: document.getElementById('contactEmail').value.trim(),
+                    phone: document.getElementById('contactPhone').value.trim(),
+                    topic: selectedCourse,
+                    message: document.getElementById('contactMessage').value.trim()
+                });
+                box.className = 'alert alert-success mb-3';
+                box.innerHTML = '<i class="fa-solid fa-circle-check me-2"></i>Thank you! Your inquiry is saved in our database.';
+                event.target.reset();
+            } catch (err) {
+                box.className = 'alert alert-danger mb-3';
+                box.textContent = 'Could not submit: make sure Node server & MongoDB are running.';
+            }
+        });
+    </script>
+    <script src="./chatbot.js"></script>
 </body>
 
 </html>

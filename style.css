@@ -1,0 +1,205 @@
+/* Minimal custom CSS — layout, colors, cards, buttons & typography use Bootstrap 5.3 */
+/* Site Accent Theme Override: Deep Forest Green (#1E3B2F) */
+:root {
+    --bs-danger: #1E3B2F;
+    --bs-danger-rgb: 30, 59, 47;
+    --bs-danger-text-emphasis: #152A21;
+    --bs-danger-bg-subtle: #E8F0EC;
+    --bs-danger-border-subtle: #C4D6CD;
+}
+
+.btn-danger {
+    --bs-btn-bg: #1E3B2F;
+    --bs-btn-border-color: #1E3B2F;
+    --bs-btn-hover-bg: #152A21;
+    --bs-btn-hover-border-color: #12231B;
+    --bs-btn-active-bg: #12231B;
+    --bs-btn-active-border-color: #0E1B15;
+    --bs-btn-disabled-bg: #1E3B2F;
+    --bs-btn-disabled-border-color: #1E3B2F;
+    --bs-btn-focus-shadow-rgb: 30, 59, 47;
+}
+
+.btn-outline-danger {
+    --bs-btn-color: #1E3B2F;
+    --bs-btn-border-color: #1E3B2F;
+    --bs-btn-hover-bg: #1E3B2F;
+    --bs-btn-hover-border-color: #1E3B2F;
+    --bs-btn-active-bg: #152A21;
+    --bs-btn-active-border-color: #152A21;
+    --bs-btn-disabled-color: #1E3B2F;
+    --bs-btn-disabled-border-color: #1E3B2F;
+    --bs-btn-focus-shadow-rgb: 30, 59, 47;
+}
+
+.btn-link.text-danger:hover,
+.btn-link.text-danger:focus,
+a.text-danger:hover {
+    color: #152A21 !important;
+}
+
+html,
+body {
+    background-color: #ffffff;
+    color: #212529;
+    overflow-x: clip;
+}
+
+.brand-logo {
+    height: 44px;
+    width: auto;
+    mix-blend-mode: multiply;
+}
+
+.navbar-glass {
+    background: rgba(255, 255, 255, 0.92) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.navbar .nav-link {
+    font-size: 0.9rem;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.navbar .nav-link:not(.active):hover {
+    background-color: #DCE8E2;
+    color: #1E3B2F !important;
+    transform: translateY(-1px);
+}
+
+@media (min-width: 992px) {
+    .nav-pill-bar {
+        border-radius: 999px !important;
+    }
+}
+
+.card-hover {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1.25rem rgba(15, 23, 42, 0.08) !important;
+}
+
+.stat-hover {
+    transition: all 0.2s ease;
+}
+
+.stat-hover:hover {
+    background-color: #1E3B2F !important;
+    border-color: #1E3B2F !important;
+    color: #ffffff !important;
+}
+
+.stat-hover:hover .text-danger,
+.stat-hover:hover .text-secondary,
+.stat-hover:hover .text-dark {
+    color: #ffffff !important;
+}
+
+.avatar-stack img + img {
+    margin-left: -10px;
+}
+
+.media-fallback {
+    display: none;
+}
+
+.ticker-wrap {
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.ticker-track {
+    display: inline-block;
+    animation: ticker-scroll 25s linear infinite;
+}
+
+.ticker-track.reverse {
+    animation-direction: reverse;
+}
+
+@keyframes ticker-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+.marquee-wrap {
+    overflow: hidden;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: infinite-slide 30s linear infinite;
+}
+
+.marquee-track.reverse {
+    animation-direction: reverse;
+    animation-duration: 32s;
+}
+
+.marquee-wrap:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes infinite-slide {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+/* Responsive polish across phones, tablets & laptops */
+.founder-img {
+    width: 100%;
+    max-width: 380px;
+    height: 420px;
+}
+
+.map-iframe {
+    width: 100%;
+    height: 420px;
+}
+
+@media (max-width: 991.98px) {
+    .navbar .navbar-collapse {
+        max-height: 75vh;
+        overflow-y: auto;
+    }
+
+    .founder-img {
+        height: 360px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .brand-logo {
+        height: 34px;
+    }
+
+    .display-4 {
+        font-size: 2rem;
+    }
+
+    .display-5 {
+        font-size: 1.75rem;
+    }
+
+    .display-6 {
+        font-size: 1.5rem;
+    }
+
+    .founder-img {
+        height: 300px;
+    }
+
+    .map-iframe {
+        height: 280px;
+    }
+
+    #achieversTrack .card {
+        width: 235px !important;
+    }
+}
